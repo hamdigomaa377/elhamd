@@ -4,226 +4,78 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>الحمد للموبيليا — أثاث فاخر وتفصيل على المقاس</title>
-<meta name="description" content="الحمد للموبيليا — معرض أثاث فاخر وتفصيل على المقاس: صالونات، غرف نوم، سفرة، ركنات، دريسنج، جزامات. شحن لجميع المحافظات.">
+<meta name="description" content="الحمد للموبيليا — معرض أثاث فاخر وتفصيل على المقاس: صالونات، غرف نوم، سفرة، ركنات، دريسنج، جزامات — مع قسم كامل للخامات والتشطيبات ونموذج طلب تفصيل. شحن لجميع المحافظات.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23211a13%22/><text x=%2250%22 y=%2268%22 font-size=%2258%22 text-anchor=%22middle%22 fill=%22%23c9a86a%22 font-family=%22serif%22>ح</text></svg>">
 <link rel="stylesheet" href="fonts.css">
-<style>
-:root{
-  --ivory:#f4f0e8; --ivory2:#ece4d6; --card:#faf7f1;
-  --ink:#211a13; --ink2:#57493a; --mut:rgba(33,26,19,.64);
-  --line:rgba(33,26,19,.16); --brass:#a87e4f; --brass2:#c9a86a;
-  --disp:'El Messiri',serif; --body:'Tajawal',sans-serif;
-  --mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace;
-}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-html,body{max-width:100%;overflow-x:hidden}
-body{background:var(--ivory);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.65}
-img{max-width:100%;display:block}
-a{color:inherit;text-decoration:none}
-.mono{font-family:var(--mono);direction:ltr;unicode-bidi:embed}
-.wrap{max-width:1260px;margin:0 auto;padding:0 20px}
-/* header */
-header.site{position:sticky;top:0;z-index:50;background:rgba(244,240,232,.96);border-bottom:1px solid var(--ink)}
-header.site .wrap{display:flex;align-items:center;gap:18px;padding-top:10px;padding-bottom:10px}
-.logo{font-family:var(--disp);font-weight:700;font-size:24px;line-height:1.1}
-.logo small{display:block;font-family:var(--body);font-weight:400;font-size:11.5px;color:var(--mut);letter-spacing:.04em}
-nav.main{display:flex;gap:20px;margin-inline-start:auto;font-size:15.5px;font-weight:500}
-nav.main a{padding:8px 2px;border-bottom:2px solid transparent}
-nav.main a:hover{border-bottom-color:var(--brass)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:9px 24px;border:1px solid var(--ink);font-family:var(--body);font-weight:700;font-size:16.5px;cursor:pointer;background:transparent;color:var(--ink);transition:background .18s,color .18s,border-color .18s}
-.btn.ink{background:var(--ink);color:var(--ivory)}
-.btn.ink:hover{background:var(--brass);border-color:var(--brass);color:#fff}
-.btn.brass{background:var(--brass);border-color:var(--brass);color:#fff}
-.btn.brass:hover{background:var(--ink);border-color:var(--ink)}
-.btn.light{border-color:var(--ivory);color:var(--ivory)}
-.btn.light:hover{background:var(--ivory);color:var(--ink)}
-.btn.sm{min-height:44px;padding:6px 18px;font-size:15px}
-/* hero */
-.hero{display:grid;grid-template-columns:1fr 1.15fr;border-bottom:1px solid var(--ink)}
-.hero .panel{background:var(--ink);color:var(--ivory);padding:52px 44px;display:flex;flex-direction:column;justify-content:center}
-.hero .kick{color:var(--brass2);font-size:14.5px;font-weight:700;letter-spacing:.03em;display:flex;align-items:center;gap:10px}
-.hero .kick::before{content:"";width:36px;height:1px;background:var(--brass2)}
-.hero h1{font-family:var(--disp);font-weight:700;font-size:clamp(52px,7.5vw,88px);line-height:1.05;margin-top:12px}
-.hero h1 .b{color:var(--brass2)}
-.hero p{color:rgba(244,240,232,.82);font-size:clamp(16.5px,2vw,19px);margin-top:14px;max-width:480px}
-.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.hero .stats{display:flex;gap:0;margin-top:34px;border:1px solid rgba(244,240,232,.25)}
-.hero .stats div{flex:1;padding:12px 14px;border-inline-end:1px solid rgba(244,240,232,.25)}
-.hero .stats div:last-child{border-inline-end:none}
-.hero .stats b{font-family:var(--disp);font-size:24px;display:block;line-height:1.2;color:#fff}
-.hero .stats span{font-size:13px;color:rgba(244,240,232,.7)}
-.hero .photo{min-height:380px}
-.hero .photo img{width:100%;height:100%;object-fit:cover}
-/* trust strip */
-.trust{border-bottom:1px solid var(--line)}
-.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);padding-top:0;padding-bottom:0}
-.trust div{padding:16px 14px;text-align:center;font-weight:700;font-size:15.5px;border-inline-end:1px solid var(--line)}
-.trust div:last-child{border-inline-end:none}
-.trust span{display:block;font-weight:400;font-size:13px;color:var(--mut)}
-/* sections */
-section.block{padding:52px 0 8px}
-.sec-head{display:flex;align-items:flex-end;gap:16px;margin-bottom:22px;flex-wrap:wrap}
-.sec-head .rule{min-width:36px}
-.sec-head .no{font-family:var(--mono);font-size:13px;color:var(--brass);direction:ltr;padding-bottom:8px}
-.sec-head h2{font-family:var(--disp);font-weight:700;font-size:clamp(30px,4.6vw,42px);line-height:1.15}
-.sec-head .rule{flex:1;height:1px;background:var(--ink);margin-bottom:12px;opacity:.85}
-.sec-head .cnt{font-size:14px;color:var(--mut);padding-bottom:8px;white-space:nowrap}
-/* tiles */
-.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.tile{position:relative;border:1px solid var(--ink);overflow:hidden;display:block;aspect-ratio:16/10;background:var(--ivory2)}
-.tile img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
-.tile:hover img{transform:scale(1.045)}
-.tile .chip{position:absolute;bottom:0;inset-inline:0;background:var(--ink);color:var(--ivory);display:flex;align-items:center;gap:10px;padding:10px 14px}
-.tile .chip b{font-family:var(--disp);font-size:19px;font-weight:700}
-.tile .chip span{margin-inline-start:auto;font-size:13px;color:var(--brass2);white-space:nowrap}
-/* dark feature */
-.dark{background:var(--ink);color:var(--ivory);margin-top:56px;padding:52px 0 56px}
-.dark .sec-head h2{color:var(--ivory)}
-.dark .sec-head .rule{background:var(--ivory)}
-.dark .sec-head .cnt{color:rgba(244,240,232,.65)}
-.dark .sub{color:rgba(244,240,232,.75);max-width:620px;margin:-6px 0 22px}
-.feat-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.feat-card{border:1px solid rgba(244,240,232,.4);background:transparent;cursor:pointer;text-align:right;font-family:var(--body);width:100%;padding:0;color:var(--ivory)}
-.feat-card .im{aspect-ratio:4/3;overflow:hidden;display:block}
-.feat-card img{width:100%;height:100%;object-fit:cover}
-.feat-card .tx{padding:16px 18px 18px;display:block}
-.feat-card h3{font-family:var(--disp);font-size:clamp(21px,3vw,26px);font-weight:700;line-height:1.3}
-.feat-card p{color:rgba(244,240,232,.72);font-size:15.5px;margin-top:5px}
-.badge{display:inline-block;background:var(--brass);color:#fff;font-size:13px;font-weight:700;padding:2px 12px;margin-bottom:8px}
-/* catalog grid */
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(245px,1fr));gap:16px;padding-bottom:14px}
-.card{border:1px solid var(--line);background:var(--card);cursor:pointer;text-align:right;font-family:var(--body);width:100%;padding:0;transition:border-color .18s,transform .18s,box-shadow .18s}
-.card:hover{border-color:var(--brass);transform:translateY(-3px);box-shadow:0 10px 24px rgba(33,26,19,.10)}
-.card .im{aspect-ratio:4/3;overflow:hidden;display:block;background:var(--ivory2)}
-.card img{width:100%;height:100%;object-fit:cover}
-.card .tx{padding:13px 15px 15px;display:block}
-.card h3{font-size:18px;font-weight:700;line-height:1.4}
-.card .sub{font-size:13.5px;color:var(--mut);margin-top:2px}
-.card .go{margin-top:9px;font-size:13.5px;font-weight:700;color:var(--brass);display:flex;align-items:center;gap:6px}
-.card .go::after{content:"";flex:1;height:1px;background:var(--line)}
-/* info */
-.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding-bottom:14px}
-.info-card{border:1px solid var(--line);background:var(--card);padding:22px 20px}
-.info-card .n{font-family:var(--disp);font-size:34px;color:var(--brass);line-height:1}
-.info-card h3{font-family:var(--disp);font-size:21px;font-weight:700;margin-top:8px}
-.info-card p{color:var(--mut);font-size:15.5px;margin-top:5px}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding-bottom:14px}
-.step{border-top:2px solid var(--brass);padding-top:14px}
-.step .n{font-family:var(--mono);font-size:13px;color:var(--brass);direction:ltr;display:block;text-align:left}
-.step h3{font-family:var(--disp);font-size:20px;font-weight:700;margin-top:4px}
-.step p{color:var(--mut);font-size:15px;margin-top:3px}
-details{border-bottom:1px solid var(--line)}
-details:first-of-type{border-top:1px solid var(--line)}
-details summary{cursor:pointer;list-style:none;padding:17px 2px;font-weight:700;font-size:17.5px;display:flex;align-items:center;gap:10px;min-height:44px}
-details summary::-webkit-details-marker{display:none}
-details summary .pl{margin-inline-start:auto;color:var(--brass);font-size:22px;line-height:1}
-details[open ] summary .pl{transform:rotate(45deg)}
-details .ans{padding:0 2px 18px;color:var(--mut);font-size:16px;max-width:700px}
-/* footer */
-footer{background:var(--ink);color:var(--ivory);margin-top:60px}
-footer .wrap{padding-top:42px;padding-bottom:100px}
-footer .big{font-family:var(--disp);font-weight:700;font-size:clamp(36px,6vw,56px);line-height:1.1}
-footer .big .b{color:var(--brass2)}
-footer .fl{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:18px;border-top:1px solid rgba(244,240,232,.25);padding-top:18px;font-size:15px;color:rgba(244,240,232,.75)}
-/* floating WA */
-.wa-float{position:fixed;bottom:18px;inset-inline-start:18px;z-index:60;width:56px;height:56px;background:#1faa55;border:1px solid rgba(0,0,0,.2);border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(0,0,0,.25)}
-.wa-float svg{width:29px;height:29px;fill:#fff}
-/* sheet */
-.sheet{position:fixed;inset:0;z-index:80;background:var(--ivory);overflow-y:auto;display:none}
-.sheet.open{display:block}
-.sheet .bar{position:sticky;top:0;background:var(--ivory);border-bottom:1px solid var(--ink);z-index:5}
-.sheet .bar .wrap{display:flex;align-items:center;gap:14px;padding-top:10px;padding-bottom:10px}
-.sheet .bar .cat-no{font-family:var(--mono);font-size:13px;color:var(--brass);direction:ltr}
-.xbtn{margin-inline-start:auto;width:46px;height:46px;border:1px solid var(--ink);background:var(--ink);color:var(--ivory);font-size:21px;cursor:pointer;font-family:var(--mono)}
-.xbtn:hover{background:var(--brass);border-color:var(--brass);color:#fff}
-.stage{position:relative;background:var(--ivory2);border-bottom:1px solid var(--line);touch-action:pan-y}
-.stage img{width:100%;max-height:62vh;object-fit:contain;background:var(--ivory2);cursor:zoom-in}
-.navbtn{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border:1px solid var(--ink);background:var(--ivory);font-size:19px;cursor:pointer;font-family:var(--mono);z-index:3}
-.navbtn.prev{inset-inline-start:12px}.navbtn.next{inset-inline-end:12px}
-.dots{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);display:flex;gap:7px;z-index:3}
-.dots i{width:9px;height:9px;border:1px solid var(--ink);background:var(--ivory);display:block;border-radius:50%}
-.dots i.on{background:var(--brass);border-color:var(--brass)}
-.sheet .body{padding:24px 0 60px}
-.sheet h2{font-family:var(--disp);font-weight:700;font-size:clamp(28px,5.4vw,42px);line-height:1.2}
-.sheet .desc{color:var(--mut);font-size:17.5px;margin-top:10px;max-width:640px}
-.meta{margin-top:22px;border-top:1px solid var(--ink)}
-.meta div{display:flex;gap:14px;padding:11px 2px;border-bottom:1px solid var(--line);font-size:16px}
-.meta dt{color:var(--mut);min-width:86px}
-.meta dd{font-weight:700}
-.sheet .cta{margin-top:24px;display:flex;flex-wrap:wrap;gap:12px}
-.hint{font-size:13.5px;color:var(--mut);margin-top:10px}
-/* viewer */
-.viewer{position:fixed;inset:0;z-index:90;background:#14100c;display:none;overflow:hidden}
-.viewer.open{display:block}
-.viewer .vstage{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;touch-action:none}
-.viewer img{max-width:100%;max-height:100%;user-select:none;-webkit-user-drag:none}
-.viewer .vbar{position:absolute;top:0;left:0;right:0;display:flex;align-items:center;gap:12px;padding:12px 16px;color:var(--ivory);z-index:4}
-.viewer .vcount{font-family:var(--mono);font-size:14px;direction:ltr}
-.viewer .xbtn{background:transparent;color:var(--ivory);border-color:var(--ivory)}
-.viewer .navbtn{background:rgba(20,16,12,.55);color:var(--ivory);border-color:var(--ivory)}
-@media (max-width:900px){
-  nav.main{display:none}
-  .hero{grid-template-columns:1fr}
-  .hero .panel{padding:38px 22px}
-  .hero .photo{min-height:260px;order:-1}
-  .tiles{grid-template-columns:repeat(2,1fr)}
-  .info-grid{grid-template-columns:1fr}
-  .steps{grid-template-columns:repeat(2,1fr)}
-  .trust .wrap{grid-template-columns:repeat(2,1fr)}
-  .trust div{border-bottom:1px solid var(--line)}
-}
-@media (max-width:700px){
-  .feat-grid{grid-template-columns:1fr}
-  .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
-  .card h3{font-size:16px}
-  .tiles{grid-template-columns:1fr 1fr;gap:10px}
-  .tile .chip b{font-size:16px}
-}
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *{transition:none!important}
-}
-
-/* ===== Category view (app-like) ===== */
-#catalog section{display:none}
-body[data-view="cat"] #catalog section.active-sec{display:block}
-body[data-view="cat"] #catalog .sec-head{display:none}
-body[data-view="cat"] .hero,body[data-view="cat"] .mq,body[data-view="cat"] .trust,body[data-view="cat"] #tiles,body[data-view="cat"] #own,body[data-view="cat"] #how,body[data-view="cat"] #faq{display:none}
-#catbar{display:none;position:sticky;top:57px;z-index:40;background:var(--ivory);border-bottom:1px solid var(--line);padding:10px 16px;align-items:center;gap:14px}
-body[data-view="cat"] #catbar{display:flex}
-#cat-back{min-height:44px;padding:8px 16px;background:var(--ink);color:var(--ivory);border:1px solid var(--ink);font:inherit;font-weight:700;font-size:15px;cursor:pointer}
-#cat-back:active{background:var(--brass);border-color:var(--brass)}
-.cb-t{display:flex;flex-direction:column;line-height:1.25}
-.cb-t b{font-family:"El Messiri",serif;font-size:20px}
-.cb-t span{font-size:12.5px;color:var(--mut)}
-
-/* ===== Distinctive touches ===== */
-::selection{background:var(--brass);color:#fff}
-.mq{overflow:hidden;background:var(--ink);color:var(--ivory);border-block:1px solid var(--ink);padding:10px 0;direction:ltr}
-.mq-in{display:flex;gap:26px;width:max-content;animation:mqmove 26s linear infinite;font-size:14.5px;font-weight:700;white-space:nowrap}
-.mq-in i{color:var(--brass2);font-style:normal}
-@keyframes mqmove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion: reduce){.mq-in{animation:none}}
-.tile .tnum{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;color:var(--brass2);white-space:nowrap}
-.hero h1{font-size:clamp(40px,9.5vw,66px)}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body data-view="home">
 
-<header class="site"><div class="wrap">
+<!-- ===== مكتبة الأيقونات (SVG مرسومة ذاتيًا — بلا أي ملفات خارجية) ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-bed" viewBox="0 0 24 24"><path d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8"/><path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M2 17h20"/><path d="M12 4v6"/></symbol>
+<symbol id="i-kids" viewBox="0 0 24 24"><rect x="3" y="13" width="8" height="8"/><rect x="13" y="13" width="8" height="8"/><rect x="8" y="3" width="8" height="8"/></symbol>
+<symbol id="i-sofa" viewBox="0 0 24 24"><path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3"/><path d="M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v2H6v-2a2 2 0 0 0-4 0Z"/><path d="M4 18v2M20 18v2"/></symbol>
+<symbol id="i-corner" viewBox="0 0 24 24"><path d="M4 20V5a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v7"/><path d="M4 12h16a1 1 0 0 1 1 1v7"/><path d="M4 20h17"/><path d="M12 12v8"/></symbol>
+<symbol id="i-dining" viewBox="0 0 24 24"><path d="M8 5.5h8"/><path d="M12 3v2.5"/><path d="M3 10h18"/><path d="M5 10l1.5 10M19 10l-1.5 10"/><path d="M7.5 15h9"/></symbol>
+<symbol id="i-wardrobe" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18"/><path d="M12 3v18"/><path d="M9.5 11v3M14.5 11v3"/></symbol>
+<symbol id="i-tv" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12"/><path d="M9 21h6"/></symbol>
+<symbol id="i-buffet" viewBox="0 0 24 24"><path d="M3 9h18"/><path d="M5 9v11M19 9v11"/><path d="M3 15h18"/><path d="M10 11.5h4"/></symbol>
+<symbol id="i-desk" viewBox="0 0 24 24"><path d="M3 8h18"/><path d="M5 8v12M19 8v12"/><rect x="13" y="11" width="6" height="4"/></symbol>
+<symbol id="i-shoe" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18"/><path d="M4 9h16M4 15h16"/><path d="M10 6h4M10 12h4M10 18h4"/></symbol>
+<symbol id="i-ruler" viewBox="0 0 24 24"><rect x="2" y="10" width="20" height="5"/><path d="M6.5 10v2.5M11 10v2.5M15.5 10v2.5"/></symbol>
+<symbol id="i-wood" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/><path d="M12 3.5v3"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3.5 12.5L12 17l8.5-4.5"/><path d="M3.5 17L12 21.5 20.5 17"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 2.8V11c0 4.8-3 7.8-7 9.7C8 18.8 5 15.8 5 11V5.8z"/><path d="M9 11.5l2.2 2.2 4.3-4.2"/></symbol>
+<symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9.5" r="5.5"/><path d="M9.8 9.5l1.7 1.7 3-3"/><path d="M8.6 14.3L7 21l5-2.4L17 21l-1.6-6.7"/></symbol>
+<symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 5h18l-6.8 7.8V19l-4.4 2.2v-8.4z"/></symbol>
+<symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 7h11v9H2z"/><path d="M13 10h4l3 3v3h-7"/><circle cx="6.5" cy="18" r="1.8"/><circle cx="16.5" cy="18" r="1.8"/></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4"/><path d="M5 4h12l-2.5 3.5L17 11H5"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h12"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14"/><path d="M19 5L5 19"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5l5.2 5.2L20 6.8"/></symbol>
+<symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.8l.5-.6c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3z"/></symbol>
+</defs></svg>
+
+<!-- ===== الهيدر ===== -->
+<header class="site" id="site-head"><div class="wrap">
+  <button class="burger" id="menu-open" type="button" aria-label="افتح القائمة" aria-expanded="false" aria-controls="drawer"><svg class="ic"><use href="#i-menu"/></svg></button>
   <a class="logo" href="#">الحمد للموبيليا<small>أثاث فاخر — تفصيل على المقاس</small></a>
   <nav class="main">
-    <a href="#tiles">المجموعات</a><a href="#own">من شغلنا</a><a href="#faq">الأسئلة الشائعة</a>
+    <a href="#tiles">المجموعات</a><a href="#own">من شغلنا</a><a href="#materials">الخامات والتشطيبات</a><a href="#order">اطلب تفصيل</a><a href="#faq">الأسئلة الشائعة</a>
   </nav>
   <a class="btn ink sm" id="wa-head" target="_blank" rel="noopener" style="margin-inline-start:auto">واتساب</a>
 </div></header>
 
+<!-- ===== قائمة الموبايل (Drawer) ===== -->
+<div class="ovl" id="ovl"></div>
+<aside class="drawer" id="drawer" aria-label="قائمة التنقل">
+  <div class="d-head">
+    <span class="d-brand">الحمد <span class="b">للموبيليا</span></span>
+    <button class="xbtn sm" id="menu-close" type="button" aria-label="اقفل القائمة"><svg class="ic"><use href="#i-close"/></svg></button>
+  </div>
+  <p class="d-lab">الأقسام</p>
+  <nav class="d-cats" id="drawer-cats"></nav>
+  <p class="d-lab">تصفح الموقع</p>
+  <nav class="d-links">
+    <a class="dlink" href="#own">من شغلنا</a>
+    <a class="dlink" href="#materials">الخامات والتشطيبات</a>
+    <a class="dlink" href="#order">اطلب تفصيل</a>
+    <a class="dlink" href="#faq">الأسئلة الشائعة</a>
+  </nav>
+  <div class="d-foot">
+    <a class="btn brass" id="wa-drawer" target="_blank" rel="noopener"><svg class="ic fill"><use href="#i-wa"/></svg>كلمنا واتساب</a>
+    <p class="d-note">تفصيل على المقاس — شحن لجميع المحافظات</p>
+  </div>
+</aside>
+
+<!-- ===== الواجهة ===== -->
 <div class="hero">
   <div class="panel">
     <p class="kick">معرض أثاث — وتفصيل حسب الطلب</p>
-    <h1>أثاث يليق<br>بذوقك <span class="b">الرفيع</span></h1>
-    <p>تشكيلة مختارة من السوق المصري — صالونات وغرف نوم وسفرات وركنات بخشب زان طبيعي، تتفصّل على مقاس بيتك، على إيد نجارين متخصصين.</p>
+    <h1>الحمد<br><span class="b">للموبيليا</span></h1>
+    <p>أثاث يليق بذوقك الرفيع — تشكيلة مختارة من السوق المصري: صالونات وغرف نوم وسفرات وركنات بخشب زان طبيعي وتقفيل مميز، تتفصّل على مقاس بيتك على إيد نجارين متخصصين.</p>
     <div class="cta">
       <a class="btn brass" href="#tiles">استكشف المجموعات</a>
       <a class="btn light" id="wa-hero" target="_blank" rel="noopener">كلمنا واتساب</a>
@@ -242,38 +94,139 @@ body[data-view="cat"] #catbar{display:flex}
 </div></div>
 
 <div class="trust"><div class="wrap">
-  <div>شحن لجميع المحافظات<span>توصيل لحد باب البيت</span></div>
-  <div>صناعة مصرية<span>من ورشنا مباشرة</span></div>
-  <div>دفع كاش أو تحويل<span>بنكي</span></div>
-  <div>خشب زان طبيعي<span>خامة تعيش سنين</span></div>
+  <div><svg class="ic"><use href="#i-truck"/></svg>شحن لجميع المحافظات<span>توصيل لحد باب البيت</span></div>
+  <div><svg class="ic"><use href="#i-flag"/></svg>صناعة مصرية<span>من ورشنا مباشرة</span></div>
+  <div><svg class="ic"><use href="#i-shield"/></svg>تقفيل مميز<span>تشطيب نضيف من ورشتنا</span></div>
+  <div><svg class="ic"><use href="#i-wood"/></svg>خشب زان طبيعي<span>خامة تعيش سنين</span></div>
 </div></div>
 
+<!-- ===== بلاطات الأقسام ===== -->
 <section class="block" id="tiles"><div class="wrap">
-  <div class="sec-head"><span class="no">( 01 )</span><h2>المجموعات</h2><span class="rule"></span><span class="cnt">اختار قسم واتفرج</span></div>
+  <div class="sec-head"><span class="no">( + )</span><h2>المجموعات</h2><span class="rule"></span><span class="cnt">اختار قسم واتفرج</span></div>
   <div class="tiles" id="tiles-grid"></div>
 </div></section>
 
+<!-- ===== من شغلنا ===== -->
 <section class="dark" id="own"><div class="wrap">
-  <div class="sec-head"><span class="no">( 02 )</span><h2>من شغلنا</h2><span class="rule"></span><span class="cnt">من ورشتنا لبيتك</span></div>
+  <div class="sec-head"><span class="no">( + )</span><h2>من شغلنا</h2><span class="rule"></span><span class="cnt">من ورشتنا لبيتك</span></div>
   <p class="sub">قطع صممناها ونفذناها بأيدينا في الورشة — وتتفصّل لك على مقاسك بنفس الجودة والتشطيب.</p>
   <div class="feat-grid" id="feat-grid"></div>
 </div></section>
 
-<div id="catbar"><button id="cat-back" type="button">→ العودة للأقسام</button><div class="cb-t"><b id="catbar-name"></b></div></div>
+<!-- ===== شريط القسم + الفلاتر (يظهر داخل صفحات الأقسام) ===== -->
+<div id="catbar"><div class="cb-row"><button id="cat-back" type="button">→ العودة للأقسام</button><div class="cb-t"><b id="catbar-name"></b></div></div><div id="catchips" aria-label="تنقل بين الأقسام"></div>
+<div id="filterbar">
+  <div class="frow" id="style-row"><span class="flab"><svg class="ic"><use href="#i-filter"/></svg>النمط</span><span id="stylechips"></span></div>
+  <div class="frow" id="mat-row"><span class="flab"><svg class="ic"><use href="#i-wood"/></svg>الخامة</span><select id="matfilter" aria-label="تصفية حسب الخامة"></select></div>
+</div></div>
+<p class="empty-note wrap" id="empty-note" style="display:none">لا توجد قطع مطابقة لاختيارك في هذا القسم — جرّب اختيارًا آخر، أو اطلب تفصيلها على مقاسك من زرار الواتساب.</p>
 
 <main id="catalog"></main>
 
+<!-- ===== الخامات والتشطيبات ===== -->
+<section class="block" id="materials"><div class="wrap">
+  <div class="sec-head"><span class="no">( + )</span><h2>الخامات والتشطيبات</h2><span class="rule"></span><span class="cnt">قلب شغلنا</span></div>
+  <p class="mat-sub">كل قطعة عندنا بتبدأ من اختيار الخامة الصح. شغلنا بيمزج بين المودرن والنيوكلاسيك بخامات طبيعية وتشطيبات مدروسة — اتعرف عليها، وقارن بينها، واختار اللي يناسب ذوقك واستخدامك. دوس على أي بطاقة عشان تشوف تفاصيلها كاملة.</p>
 
-<section class="block" id="how"><div class="wrap">
-  <div class="sec-head"><span class="no">( + )</span><h2>إزاي تطلب؟</h2><span class="rule"></span></div>
-  <div class="steps">
-    <div class="step"><span class="n">STEP /01</span><h3>اختار التصميم</h3><p>اتفرج على المجموعات، ولو عندك صورة أو فكرة خاصة ابعتهالنا.</p></div>
-    <div class="step"><span class="n">STEP /02</span><h3>كلمنا واتساب</h3><p>هنظبط معاك المقاسات والخامة واللون، ونقولك السعر والمدة بصراحة.</p></div>
-    <div class="step"><span class="n">STEP /03</span><h3>التنفيذ في الورشة</h3><p>بنفذ قطعتك بخشب زان طبيعي وتشطيب نضيف، وبنبعتلك صور أثناء الشغل.</p></div>
-    <div class="step"><span class="n">STEP /04</span><h3>التوصيل والدفع</h3><p>توصلك لحد البيت وتستلمها جاهزة على الاستخدام.</p></div>
+  <h3 class="mat-h3"><svg class="ic"><use href="#i-wood"/></svg>الأخشاب والخامات</h3>
+  <div class="mat-grid" id="woods-grid"></div>
+
+  <h3 class="mat-h3"><svg class="ic"><use href="#i-layers"/></svg>التشطيبات النهائية</h3>
+  <div class="mat-grid" id="finishes-grid"></div>
+
+  <h3 class="mat-h3"><svg class="ic"><use href="#i-filter"/></svg>مقارنة سريعة بين التشطيبات</h3>
+  <div class="cmp-wrap"><table class="cmp">
+    <tr><th>التشطيب</th><th>اللمعة</th><th>الملمس</th><th>مقاومة الخدش والمية</th><th>أنسب استخدام</th></tr>
+    <tr><td><b>دوكو</b></td><td>حسب اختيارك — مطفي أو لامع</td><td>أملس وموحد</td><td>عالية مع طبقة الحماية</td><td>غرف النوم والأطفال والألوان الموحدة</td></tr>
+    <tr><td><b>قشرة طبيعية</b></td><td>هادية وطبيعية</td><td>دافئ بعروق باينة</td><td>متوسطة — تتجنب المية المباشرة</td><td>الصالونات والدريسنج والقطع المميزة</td></tr>
+    <tr><td><b>مطفي</b></td><td>بلا لمعة</td><td>مخملي ناعم</td><td>عالية وبيخفي البصمات</td><td>الاستخدام اليومي وغرف المعيشة</td></tr>
+    <tr><td><b>لامع</b></td><td>لمعة عالية</td><td>زجاجي أملس</td><td>متوسطة وبيبان عليه الغبار</td><td>المداخل والبوفيهات وقطع العرض</td></tr>
+    <tr><td><b>معالجة واقية</b></td><td>حسب التشطيب الأصلي</td><td>حسب التشطيب الأصلي</td><td>الأعلى</td><td>السفرة والمداخل والقطع القريبة من المية</td></tr>
+  </table></div>
+
+  <div class="info-grid" style="margin-top:26px">
+    <div class="info-card"><span class="n"><svg class="ic"><use href="#i-shield"/></svg></span><h3>جودة تتطمن لها</h3><p>خامات أصلية وتقفيل مميز، وبنراجع كل قطعة قبل ما تطلع من الورشة.</p></div>
+    <div class="info-card"><span class="n"><svg class="ic"><use href="#i-ruler"/></svg></span><h3>تفصيل حسب الطلب</h3><p>أي تصميم عندنا أو من عندك، بيتفصل على مقاس مساحتك بالخامة واللون اللي تختاره.</p></div>
+    <div class="info-card"><span class="n"><svg class="ic"><use href="#i-award"/></svg></span><h3>صناعة من ورشتنا</h3><p>شغل مصري بأيدي نجارين متخصصين، وبنبعتلك صور أثناء التنفيذ.</p></div>
+  </div>
+
+  <h3 class="mat-h3"><svg class="ic"><use href="#i-ruler"/></svg>اختر خاماتك واطلب تفصيلك</h3>
+  <div class="pick-wrap">
+    <div class="pick-group">
+      <p class="plab"><svg class="ic"><use href="#i-wood"/></svg>الخامة الأساسية</p>
+      <div class="pick-chips" id="pick-woods"></div>
+    </div>
+    <div class="pick-group">
+      <p class="plab"><svg class="ic"><use href="#i-layers"/></svg>التشطيب</p>
+      <div class="pick-chips" id="pick-finishes"></div>
+    </div>
+    <div class="pick-out">
+      <p id="pick-summary">اختار الخامة والتشطيب اللي يعجبوك، وهنظبط طلبك على واتساب.</p>
+      <a class="btn brass" id="pick-wa" target="_blank" rel="noopener">اطلب بخاماتك على واتساب</a>
+    </div>
   </div>
 </div></section>
 
+<!-- ===== نموذج طلب تفصيل ===== -->
+<section class="block" id="order"><div class="wrap">
+  <div class="sec-head"><span class="no">( + )</span><h2>اطلب تفصيل</h2><span class="rule"></span><span class="cnt">طلبك بيتبعت واتساب جاهز</span></div>
+  <p class="mat-sub">عبّي اللي يعجبك من الخانات — الملخص بيتركب تحت وانت بتكتب، ولما تدوس إرسال هيوصلنا طلبك كامل على واتساب. المقاس واللون النهائي بنظبطهم معاك في المحادثة.</p>
+  <div class="order-wrap">
+    <form class="order-form" id="order-form" novalidate>
+      <div class="fld">
+        <label for="of-room">نوع الغرفة / القطعة</label>
+        <select id="of-room"></select>
+      </div>
+      <div class="fld">
+        <label for="of-style">النمط</label>
+        <select id="of-style">
+          <option value="">لسه هختار معاكم</option>
+          <option value="مودرن">مودرن</option>
+          <option value="نيوكلاسيك">نيوكلاسيك</option>
+          <option value="مزيج مودرن ونيوكلاسيك">مزيج مودرن ونيوكلاسيك</option>
+        </select>
+      </div>
+      <div class="fld">
+        <label for="of-wood">الخامة المفضلة</label>
+        <select id="of-wood"></select>
+      </div>
+      <div class="fld">
+        <label for="of-finish">التشطيب المفضل</label>
+        <select id="of-finish"></select>
+      </div>
+      <div class="fld full">
+        <label for="of-size">المقاسات (لو معروفة)</label>
+        <input type="text" id="of-size" placeholder="مثال: دولاب 240 سم عرض في 260 سم ارتفاع" autocomplete="off">
+      </div>
+      <div class="fld full">
+        <label for="of-notes">ملاحظات</label>
+        <textarea id="of-notes" rows="3" placeholder="أي تفاصيل تانية: لون معين، صورة عندك عايز زيها، ميعاد الاستلام…"></textarea>
+      </div>
+    </form>
+    <aside class="osummary" aria-live="polite">
+      <h3><svg class="ic"><use href="#i-ruler"/></svg>ملخص طلبك</h3>
+      <div class="osum-body" id="of-summary"></div>
+      <div class="osum-actions">
+        <a class="btn brass" id="of-wa" target="_blank" rel="noopener"><svg class="ic fill"><use href="#i-wa"/></svg>إرسال الطلب واتساب</a>
+        <button class="btn ink" id="of-copy" type="button"><svg class="ic"><use href="#i-copy"/></svg>نسخ ملخص الطلب</button>
+      </div>
+      <p class="osum-note">من غير أي التزام — دي بداية كلام، وهنرد عليك بالتفاصيل والمقاس المناسب.</p>
+    </aside>
+  </div>
+</div></section>
+
+<!-- ===== إزاي تطلب ===== -->
+<section class="block" id="how"><div class="wrap">
+  <div class="sec-head"><span class="no">( + )</span><h2>إزاي تطلب؟</h2><span class="rule"></span></div>
+  <div class="steps">
+    <div class="step"><span class="n">+</span><h3>اختار التصميم</h3><p>اتفرج على المجموعات، ولو عندك صورة أو فكرة خاصة ابعتهالنا.</p></div>
+    <div class="step"><span class="n">+</span><h3>كلمنا واتساب</h3><p>هنظبط معاك المقاسات والخامة واللون، ونحدد معاك مدة التنفيذ بصراحة.</p></div>
+    <div class="step"><span class="n">+</span><h3>التنفيذ في الورشة</h3><p>بنفذ قطعتك بخشب زان طبيعي وتشطيب نضيف، وبنبعتلك صور أثناء الشغل.</p></div>
+    <div class="step"><span class="n">+</span><h3>التوصيل والتركيب</h3><p>توصلك لحد البيت وتستلمها جاهزة على الاستخدام.</p></div>
+  </div>
+</div></section>
+
+<!-- ===== الأسئلة الشائعة ===== -->
 <section class="block" id="faq"><div class="wrap">
   <div class="sec-head"><span class="no">( + )</span><h2>أسئلة بتتكرر</h2><span class="rule"></span></div>
   <details><summary>التصميمات دي جاهزة ولا تفصيل؟<span class="pl">+</span></summary><p class="ans">أي تصميم يعجبك بنفذه لك تفصيل على مقاسك، وتقدر تعدّل اللون والخامة والمقاسات. وفيه قطع من شغلنا جاهزة للعرض في قسم «من شغلنا».</p></details>
@@ -287,6 +240,8 @@ body[data-view="cat"] #catbar{display:flex}
   <p class="big">الحمد <span class="b">للموبيليا</span></p>
   <div class="fl">
     <span>أثاث فاخر وتفصيل على المقاس</span>
+    <a href="#materials">الخامات والتشطيبات</a>
+    <a href="#order">اطلب تفصيل</a>
     <a class="mono" href="tel:+201029660311" dir="ltr">+20 102 966 0311</a>
     <span>شحن لجميع المحافظات — صناعة مصرية بخامات طبيعية</span>
   </div>
@@ -296,6 +251,7 @@ body[data-view="cat"] #catbar{display:flex}
   <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.8l.5-.6c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3z"/></svg>
 </a>
 
+<!-- ===== بيان القطعة (Quick View) ===== -->
 <div class="sheet" id="sheet" role="dialog" aria-modal="true">
   <div class="bar"><div class="wrap">
     <span class="cat-no" id="sheet-cat"></span>
@@ -313,9 +269,16 @@ body[data-view="cat"] #catbar{display:flex}
     <p class="desc" id="sheet-desc"></p>
     <dl class="meta">
       <div><dt>القسم</dt><dd id="sheet-catname"></dd></div>
-      <div><dt>التنفيذ</dt><dd>تفصيل على مقاسك — اللون والخامة حسب اختيارك</dd></div>
-      <div><dt>الدفع</dt><dd>كاش أو تحويل بنكي</dd></div>
+      <div id="row-style" style="display:none"><dt>النمط</dt><dd id="sheet-style"></dd></div>
+      <div id="row-mats" style="display:none"><dt>الخامة</dt><dd id="sheet-mats"></dd></div>
+      <div><dt>التعديل</dt><dd>قابل للتعديل والتفصيل حسب المقاس والطلب — اللون والخامة حسب اختيارك</dd></div>
     </dl>
+    <div class="matbox" id="matbox">
+      <h3><svg class="ic"><use href="#i-layers"/></svg>الخامات والتشطيبات</h3>
+      <p id="matbox-own" style="display:none"></p>
+      <p id="matbox-gen">خامات متاحة لتفصيل هذه القطعة عندنا: خشب زان طبيعي للهياكل، وقشرة طبيعية أو ألواح MDF وكونتر للواجهات، وتشطيب دوكو مطفي أو لامع أو قشرة طبيعية — وهنساعدك تختار الأنسب لذوقك واستخدامك.</p>
+      <button class="btn sm ink" id="matbox-go" type="button">اتعرف على الخامات والتشطيبات</button>
+    </div>
     <div class="cta">
       <a class="btn brass" id="sheet-wa" target="_blank" rel="noopener">اطلبها على واتساب</a>
       <button class="btn ink" id="sheet-zoom">شوف الصورة مكبرة</button>
@@ -324,214 +287,37 @@ body[data-view="cat"] #catbar{display:flex}
   </div>
 </div>
 
+<!-- ===== نافذة تفاصيل الخامة / التشطيب ===== -->
+<div class="mat-modal" id="mat-modal" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="mm-ovl" id="mm-ovl"></div>
+  <div class="mm-panel">
+    <div class="mm-head">
+      <span class="mm-kind" id="mm-kind"></span>
+      <button class="xbtn" id="mm-close" aria-label="إغلاق">×</button>
+    </div>
+    <div class="mm-im"><img id="mm-img" alt=""></div>
+    <div class="mm-body">
+      <h3 id="mm-name"></h3>
+      <p class="mm-intro" id="mm-intro"></p>
+      <dl class="meta" id="mm-rows"></dl>
+      <h4 class="mm-fh">أهم المميزات</h4>
+      <ul class="mm-feats" id="mm-feats"></ul>
+      <a class="btn brass" id="mm-wa" target="_blank" rel="noopener">اطلب تفصيل بالخامة دي واتساب</a>
+    </div>
+  </div>
+</div>
+
+<!-- ===== العارض المكبر ===== -->
 <div class="viewer" id="viewer">
-  <div class="vbar"><span class="vcount" id="vcount"></span><button class="xbtn" id="viewer-close" aria-label="إغلاق">×</button></div>
+  <div class="vbar"><span class="vdots" id="vdots"></span><button class="xbtn" id="viewer-close" aria-label="إغلاق">×</button></div>
   <div class="vstage" id="vstage"><img id="vimg" alt=""></div>
   <button class="navbtn prev" id="vv-prev" aria-label="السابق">‹</button>
   <button class="navbtn next" id="vv-next" aria-label="التالي">›</button>
 </div>
 
-<script>
-var PHONE = '201029660311';
-var CATS = [{"id": "salons", "name": "الصالونات", "prods": [{"img": "eg-salons-0.jpg", "t": "راحة الصفوة أنتريه متعدد الاستخدام", "d": "", "kind": "eg", "credit": null, "img2": "eg-salons-0b.jpg"}, {"img": "eg-salons-1.jpg", "t": "نعومة الانسياب أنتريه مودرن", "d": "", "kind": "eg", "credit": null}, {"img": "eg-salons-2.jpg", "t": "نوفا أنتريه مودرن", "d": "", "kind": "eg", "credit": null, "img2": "eg-salons-2b.jpg"}, {"img": "eg-salons-3.jpg", "t": "باندا أنتريه مودرن", "d": "", "kind": "eg", "credit": null}, {"img": "eg-salons-4.jpg", "t": "فخامة مونتي أنتريه مودرن", "d": "", "kind": "eg", "credit": null, "img2": "eg-salons-4b.jpg"}, {"img": "eg-salons-5.jpg", "t": "فخامة أورورا أنتريه مودرن", "d": "", "kind": "eg", "credit": null, "img2": "eg-salons-5b.jpg"}, {"img": "eg-salons-6.jpg", "t": "إيكو أنتريه مودرن", "d": "", "kind": "eg", "credit": null, "img2": "eg-salons-6b.jpg"}, {"img": "eg-salons-7.jpg", "t": "فخامة إليت أنتريه مودرن", "d": "", "kind": "eg", "credit": null, "img2": "eg-salons-7b.jpg"}, {"img": "eg-salons-8.jpg", "t": "فينيكس كومفورت أنتريه مودرن", "d": "", "kind": "eg", "credit": null}, {"img": "eg-salons-9.jpg", "t": "إليجانت كلاسيك بريميوم أنتريه", "d": "", "kind": "eg", "credit": null, "img2": "eg-salons-9b.jpg"}, {"img": "eg2-salons-2.jpg", "t": "راحة الزان – طقم انتريه تركي فاخر", "d": "", "kind": "eg", "credit": null, "img2": "eg2-salons-2b.jpg"}, {"img": "eg2-salons-3.jpg", "t": "طقم الانتريه كبوتنيه الفخامة", "d": "", "kind": "eg", "credit": null}, {"img": "eg2-salons-4.jpg", "t": "طقم أنتريه لمسة الورد", "d": "", "kind": "eg", "credit": null}, {"img": "eg2-salons-9.jpg", "t": "أناقة تركية طقم انتريه فاخر", "d": "", "kind": "eg", "credit": null, "img2": "eg2-salons-9b.jpg"}, {"t": "أورا أنتريه مودرن", "img": "eg3-salons-0.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "إيفورا أنتريه مودرن", "img": "eg3-salons-1.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "فينيسيا رويال أنتريه مودرن", "img": "eg3-salons-2.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "لمسة الراحة – طقم انتريه تركي", "img": "eg3-salons-4.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg3-salons-4b.jpg"}, {"t": "طقم انتريه ليزي بوي للراحة والإسترخاء", "img": "eg3-salons-6.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "كنبة ليفينج الأناقة الراقية", "img": "eg4-salons-0.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "طقم انتريه النخبة بلون الفانيلا", "img": "eg4-salons-1.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg4-salons-1b.jpg"}, {"t": "طقم انتريه بأناقة تركية فريدة", "img": "eg4-salons-2.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "كنبة الراحة الراقية", "img": "eg4-salons-3.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg4-salons-3b.jpg"}, {"t": "أنتريه الأناقة العصرية", "img": "eg4-salons-4.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "طقم انتريه بندا الراقي", "img": "eg4-salons-5.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg4-salons-5b.jpg"}, {"t": "انتريه مودرن ترفي", "img": "eg4-salons-6.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg4-salons-6b.jpg"}, {"t": "انتريه باندا بريميوم", "img": "eg4-salons-7.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg4-salons-7b.jpg"}, {"t": "أنتريه جوكر فخم وعصري", "img": "eg4-salons-8.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "أنترية نيو جولد تصميم مودرن فاخر", "img": "eg4-salons-9.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}], "cover": "eg-salons-0.jpg"}, {"id": "bedrooms", "name": "غرف النوم", "prods": [{"img": "real-bedroom-set.jpg", "t": "غرفة نوم كاملة", "d": "من شغلنا الحقيقي: سرير منجّد، دولاب خشب فاتح بضلف زجاج أسود وإضاءة ليد وحفر غاطس، تسريحة بمراية مدوّرة وعلبة عرض طويلة — وتتفصّل على مقاسك.", "kind": "own", "credit": null}, {"img": "eg-bedrooms-0.jpg", "t": "جولدن روم غرفة نوم مودرن", "d": "", "kind": "eg", "credit": null, "img2": "eg-bedrooms-0b.jpg"}, {"img": "eg-bedrooms-1.jpg", "t": "إمبيريال كومفورت غرفة نوم مودرن", "d": "", "kind": "eg", "credit": null, "img2": "eg-bedrooms-1b.jpg"}, {"img": "eg-bedrooms-2.jpg", "t": "رويال بيور غرفة نوم مودرن", "d": "", "kind": "eg", "credit": null, "img2": "eg-bedrooms-2b.jpg"}, {"img": "eg-bedrooms-3.jpg", "t": "هارموني غرفة نوم مودرن", "d": "", "kind": "eg", "credit": null, "img2": "eg-bedrooms-3b.jpg"}, {"img": "eg-bedrooms-4.jpg", "t": "أورا إنفينيتي غرفة نوم عصرية", "d": "", "kind": "eg", "credit": null, "img2": "eg-bedrooms-4b.jpg"}, {"img": "eg-bedrooms-5.jpg", "t": "سيلفر لاين غرفة نوم مودرن", "d": "", "kind": "eg", "credit": null, "img2": "eg-bedrooms-5b.jpg"}, {"img": "eg-bedrooms-6.jpg", "t": "مون لايت الفاخرة غرفة نوم مودرن", "d": "", "kind": "eg", "credit": null, "img2": "eg-bedrooms-6b.jpg"}, {"img": "eg-bedrooms-9.jpg", "t": "فيرونا الملكية غرفة نوم رئيسية مودرن", "d": "", "kind": "eg", "credit": null, "img2": "eg-bedrooms-9b.jpg"}, {"img": "eg-bedrooms-10.jpg", "t": "مونتانا إليت غرفة نوم مودرن", "d": "", "kind": "eg", "credit": null, "img2": "eg-bedrooms-10b.jpg"}, {"img": "eg-bedrooms-11.jpg", "t": "جليبلي إليجانس غرفة نوم مودرن", "d": "", "kind": "eg", "credit": null, "img2": "eg-bedrooms-11b.jpg"}, {"img": "eg-bedrooms-12.jpg", "t": "بيت العز غرفة نوم مودرن", "d": "", "kind": "eg", "credit": null, "img2": "eg-bedrooms-12b.jpg"}, {"img": "eg-bedrooms-13.jpg", "t": "بريميوم لاين إليت غرفة نوم مودرن", "d": "", "kind": "eg", "credit": null, "img2": "eg-bedrooms-13b.jpg"}, {"img": "tk-18.jpg", "t": "دولاب ملابس خشب طبيعي", "d": "دولاب بضلف خشب بقشرة طبيعية، من طقم غرفة كاملة.", "kind": "friend", "credit": "تيك توك @abo.sama422"}, {"img": "tk-20.jpg", "t": "دولاب خشب كبير", "d": "دولاب ملابس واسع بتشطيب خشب طبيعي.", "kind": "friend", "credit": "تيك توك @abo.sama422"}, {"img": "tk-23.jpg", "t": "دولاب جرار أبيض", "d": "دولاب بضلف جرارة بيضاء سادة وموفرة للمساحة.", "kind": "friend", "credit": "تيك توك @abo.sama422"}, {"img": "tk-25.jpg", "t": "سرير أبيض بهيدبورد", "d": "سرير بظهر غامق مميز وتشطيب أبيض نضيف.", "kind": "friend", "credit": "تيك توك @abo.sama422"}, {"img": "tk-26.jpg", "t": "دولاب أبيض بأقواس", "d": "دولاب أربع ضلف بتصميم أقواس ناعمة.", "kind": "friend", "credit": "تيك توك @abo.sama422"}, {"img": "tk-30.jpg", "t": "كومودينو خشب بدرجين", "d": "كومودينو عملي جنب السرير بأدراج واسعة.", "kind": "friend", "credit": "تيك توك @abo.sama422"}, {"img": "tk-32.jpg", "t": "تسريحة خشب بمراية", "d": "تسريحة بأدراج ومراية بيضاوية كبيرة.", "kind": "friend", "credit": "تيك توك @abo.sama422"}, {"img": "tk-33.jpg", "t": "سرير بصندوق تخزين", "d": "قاعدة سرير بتتفتح وتبقى مساحة تخزين كاملة.", "kind": "friend", "credit": "تيك توك @abo.sama422"}, {"img": "tk-34.jpg", "t": "سرير منجد بصندوق", "d": "سرير بتنجيد قماش ودرج تخزين أمامي.", "kind": "friend", "credit": "تيك توك @abo.sama422"}, {"img": "tk-35.jpg", "t": "تسريحة من زاوية تانية", "d": "نفس التسريحة الخشب باينة من الجنب.", "kind": "friend", "credit": "تيك توك @abo.sama422"}, {"img": "tk-38.jpg", "t": "تسريحة أثناء الشغل", "d": "قطعة من شغل الورشة قبل التشطيب النهائي.", "kind": "friend", "credit": "تيك توك @abo.sama422"}, {"img": "tk-53.jpg", "t": "سرير بأدراج تخزين", "d": "أدراج عملية تحت السرير لاستغلال المساحة.", "kind": "friend", "credit": "تيك توك @abo.sama422"}, {"img": "tk-56.jpg", "t": "دولاب جرار أبيض كبير", "d": "دولاب واسع بضلف جرارة ومقابض طويلة.", "kind": "friend", "credit": "تيك توك @abo.sama422"}, {"img": "eg2-bedrooms-1.jpg", "t": "غرفة نوم موريا", "d": "", "kind": "eg", "credit": null, "img2": "eg2-bedrooms-1b.jpg"}, {"img": "eg2-bedrooms-2.jpg", "t": "كوكا الفاخرة غرفة نوم ماستر", "d": "", "kind": "eg", "credit": null, "img2": "eg2-bedrooms-2b.jpg"}, {"img": "eg2-bedrooms-3.jpg", "t": "لمسة موكا غرفة نوم مودرن", "d": "", "kind": "eg", "credit": null, "img2": "eg2-bedrooms-3b.jpg"}, {"img": "eg2-bedrooms-4.jpg", "t": "غرفة نوم ماستر بلمسة الفخامة", "d": "", "kind": "eg", "credit": null, "img2": "eg2-bedrooms-4b.jpg"}, {"img": "eg2-bedrooms-5.jpg", "t": "غرفة نوم رئيسية ماستر عصرية", "d": "", "kind": "eg", "credit": null}, {"img": "eg2-bedrooms-6.jpg", "t": "أناقة النخبة غرفة نوم رئيسية", "d": "", "kind": "eg", "credit": null, "img2": "eg2-bedrooms-6b.jpg"}, {"t": "فيفا إليجانس غرفة نوم عصرية", "img": "eg3-bedrooms-1.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg3-bedrooms-1b.jpg"}, {"t": "براون الأنيقة غرفة نوم مودرن", "img": "eg3-bedrooms-2.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg3-bedrooms-2b.jpg"}, {"t": "أوريانا الفاخرة غرفة نوم مودرن", "img": "eg3-bedrooms-3.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg3-bedrooms-3b.jpg"}, {"t": "أوبرا القصر غرفة نوم كلاسيك", "img": "eg3-bedrooms-4.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg3-bedrooms-4b.jpg"}, {"t": "لوسيان برايم غرفة نوم مودرن", "img": "eg3-bedrooms-5.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg3-bedrooms-5b.jpg"}, {"t": "لولي غرفة نوم ماستر مودرن", "img": "eg3-bedrooms-6.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg3-bedrooms-6b.jpg"}, {"t": "غرفة نوم رفاهية المساء", "img": "eg3-bedrooms-7.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg3-bedrooms-7b.jpg"}, {"t": "غرفة نوم ماستر رونق الفخامة", "img": "eg3-bedrooms-8.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg3-bedrooms-8b.jpg"}, {"t": "غرفة نوم الصفاء الملكي", "img": "eg4-bedrooms-0.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg4-bedrooms-0b.jpg"}, {"t": "غرفة نوم سيمفونية الراحة", "img": "eg4-bedrooms-1.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg4-bedrooms-1b.jpg"}, {"t": "غرفة نوم رقي النقاء غرفة نوم رئيسية", "img": "eg4-bedrooms-2.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg4-bedrooms-2b.jpg"}, {"t": "غرفة نوم ماستر سحر البني الملكي", "img": "eg4-bedrooms-3.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg4-bedrooms-3b.jpg"}, {"t": "غرفة نوم ماستر سحر التصميم العصري", "img": "eg4-bedrooms-4.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg4-bedrooms-4b.jpg"}, {"t": "غرفة نوم أورورا الملكية", "img": "eg4-bedrooms-5.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg4-bedrooms-5b.jpg"}, {"t": "غرفة نوم تعكس رونق لون الفانيلا", "img": "eg4-bedrooms-6.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "غرفة نوم إينارا الملكية", "img": "eg4-bedrooms-7.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg4-bedrooms-7b.jpg"}, {"t": "غرفة نوم أناقة الملكات", "img": "eg4-bedrooms-8.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg4-bedrooms-8b.jpg"}, {"t": "غرفة نوم ماستر نعومة الكريستال", "img": "eg4-bedrooms-9.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg4-bedrooms-9b.jpg"}, {"t": "غرفة نوم لارين", "img": "eg4-bedrooms-10.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg4-bedrooms-10b.jpg"}, {"t": "غرفة نوم حبيبة بساطة وأناقة", "img": "eg4-bedrooms-11.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg4-bedrooms-11b.jpg"}, {"t": "غرفة نوم روعة الدُرّة", "img": "eg5-bedrooms-1.jpg", "img2": "eg5-bedrooms-2.jpg"}, {"t": "غرفة نوم لمسة الأحلام", "img": "eg5-bedrooms-3.jpg"}, {"t": "غرفة نوم أفيليا المودرن", "img": "eg5-bedrooms-4.jpg", "img2": "eg5-bedrooms-5.jpg"}, {"t": "غرفة نوم مودرن سيلين الأنيقة", "img": "eg5-bedrooms-6.jpg", "img2": "eg5-bedrooms-7.jpg"}, {"t": "غرفة نوم ليان الملكية مودرن", "img": "eg5-bedrooms-8.jpg", "img2": "eg5-bedrooms-9.jpg"}, {"t": "غرفة نوم لافين مودرن", "img": "eg5-bedrooms-10.jpg", "img2": "eg5-bedrooms-11.jpg"}, {"t": "غرفة نوم ماستر لامير", "img": "eg5-bedrooms-12.jpg", "img2": "eg5-bedrooms-13.jpg"}, {"t": "نسمات الملوك غرفة نوم متكاملة", "img": "eg5-bedrooms-14.jpg", "img2": "eg5-bedrooms-15.jpg"}, {"t": "رويال ميلانو غرفة نوم فاخرة", "img": "eg5-bedrooms-16.jpg", "img2": "eg5-bedrooms-17.jpg"}, {"t": "إيليجانس درو غرفة نوم فاخرة", "img": "eg5-bedrooms-18.jpg", "img2": "eg5-bedrooms-19.jpg"}, {"t": "شمس آرت غرفة نوم فنية", "img": "eg5-bedrooms-20.jpg", "img2": "eg5-bedrooms-21.jpg"}, {"t": "رويال آرت غرفة نوم تركية", "img": "eg5-bedrooms-22.jpg", "img2": "eg5-bedrooms-23.jpg"}, {"t": "سرير مودرن بقاعدة خشبية", "img": "eg5-bedrooms-24.jpg"}, {"t": "سرير مودرن منجد", "img": "eg5-bedrooms-25.jpg"}, {"t": "سرير كابوتنيه أسود", "img": "eg5-bedrooms-26.jpg"}, {"t": "سرير مودرن أبيض", "img": "eg5-bedrooms-27.jpg"}, {"t": "سرير منجد رمادي", "img": "eg5-bedrooms-28.jpg"}, {"t": "سرير مودرن أزرق", "img": "eg5-bedrooms-29.jpg"}, {"t": "تسريحة بيضاء عصرية", "img": "eg5-bedrooms-30.jpg"}, {"t": "دولاب ملابس مودرن", "img": "eg5-bedrooms-31.jpg"}, {"t": "دولاب ملابس خشب طبيعي", "img": "eg5-bedrooms-32.jpg"}, {"t": "دولاب جرار بمراية", "img": "eg5-bedrooms-33.jpg"}, {"t": "دولاب ملابس أبيض وخشبي", "img": "eg5-bedrooms-34.jpg"}, {"t": "سرير كابوتنيه أبيض", "img": "eg5-bedrooms-35.jpg"}, {"t": "دولاب أطفال أبيض", "img": "eg5-bedrooms-36.jpg"}, {"t": "سرير منجد فاخر", "img": "eg5-bedrooms-37.jpg"}, {"t": "دولاب بمراية وتسريحة", "img": "eg5-bedrooms-38.jpg"}, {"t": "تسريحة بإضاءة هوليوود", "img": "eg5-bedrooms-39.jpg"}, {"t": "تسريحة مودرن بمراية كبيرة", "img": "eg5-bedrooms-40.jpg"}, {"t": "تسريحة بيضاء بكرسي", "img": "eg5-bedrooms-41.jpg"}, {"t": "تسريحة مودرن مضيئة", "img": "eg5-bedrooms-42.jpg"}, {"t": "تسريحة بدولاب تخزين", "img": "eg5-bedrooms-43.jpg"}, {"t": "تسريحة طويلة بمراية", "img": "eg5-bedrooms-44.jpg"}, {"t": "تسريحة صغيرة بكرسي", "img": "eg5-bedrooms-45.jpg"}, {"t": "تسريحة أطفال وشباب", "img": "eg5-bedrooms-46.jpg"}, {"t": "وحدة مراية وتخزين", "img": "eg5-bedrooms-47.jpg"}, {"t": "تسريحة خشب طبيعي", "img": "eg5-bedrooms-48.jpg"}, {"t": "دولاب صغير خشب طبيعي", "img": "eg5-bedrooms-49.jpg"}, {"img": "eg6-bedrooms-1.jpg", "t": "غرفة نوم سارة غرفة نوم فاخرة", "d": "", "kind": "eg", "credit": null, "img2": "eg6-bedrooms-1b.jpg"}, {"img": "eg6-bedrooms-2.jpg", "t": "أناقة كيان غرفة نوم مودرن", "d": "", "kind": "eg", "credit": null, "img2": "eg6-bedrooms-2b.jpg"}, {"img": "eg6-bedrooms-3.jpg", "t": "سيمفونية راحة غرفة نوم دمياطية متناغمة التصميم", "d": "", "kind": "eg", "credit": null, "img2": "eg6-bedrooms-3b.jpg"}, {"img": "eg6-bedrooms-4.jpg", "t": "غرفة نوم مودرن", "d": "", "kind": "eg", "credit": null}, {"img": "eg6-bedrooms-5.jpg", "t": "غرفة نوم الملكة", "d": "", "kind": "eg", "credit": null, "img2": "eg6-bedrooms-5b.jpg"}, {"img": "eg6-bedrooms-6.jpg", "t": "غرفة نوم وكلاي", "d": "", "kind": "eg", "credit": null, "img2": "eg6-bedrooms-6b.jpg"}, {"img": "eg6-bedrooms-7.jpg", "t": "سيمبليستي إليجانس غرفة نوم مودرن", "d": "", "kind": "eg", "credit": null, "img2": "eg6-bedrooms-7b.jpg"}, {"img": "eg6-bedrooms-8.jpg", "t": "غرفة ريم غرفة نوم عصرية", "d": "", "kind": "eg", "credit": null, "img2": "eg6-bedrooms-8b.jpg"}, {"img": "eg6-bedrooms-9.jpg", "t": "غرفة نوم رئيسية لايت", "d": "", "kind": "eg", "credit": null, "img2": "eg6-bedrooms-9b.jpg"}, {"img": "eg6-bedrooms-10.jpg", "t": "غرفة نوم كوليه غرفة نوم تركية فاخرة", "d": "", "kind": "eg", "credit": null, "img2": "eg6-bedrooms-10b.jpg"}, {"img": "eg6-bedrooms-11.jpg", "t": "مجموعة النوم الملكية ريم غرفة نوم فاخرة", "d": "", "kind": "eg", "credit": null, "img2": "eg6-bedrooms-11b.jpg"}, {"img": "eg6-bedrooms-12.jpg", "t": "غرفة نوم أريانا لمسة تركية بتصميم عصري فاخر", "d": "", "kind": "eg", "credit": null, "img2": "eg6-bedrooms-12b.jpg"}, {"img": "eg6-bedrooms-13.jpg", "t": "غرفة عمولة أناقة التميز", "d": "", "kind": "eg", "credit": null, "img2": "eg6-bedrooms-13b.jpg"}], "cover": "eg-bedrooms-0.jpg"}, {"id": "kids", "name": "نوم الأطفال", "prods": [{"img": "eg-kids-0.jpg", "t": "إليت ستايل غرفة نوم شبابي", "d": "", "kind": "eg", "credit": null, "img2": "eg-kids-0b.jpg"}, {"img": "eg-kids-1.jpg", "t": "ليتل ستار غرفة نوم أطفال", "d": "", "kind": "eg", "credit": null, "img2": "eg-kids-1b.jpg"}, {"img": "eg-kids-2.jpg", "t": "غرفة اطفال", "d": "", "kind": "eg", "credit": null}, {"img": "tk-27.jpg", "t": "سرير أطفال أبيض", "d": "سرير مفرد بظهر على شكل قلب.", "kind": "friend", "credit": "تيك توك @abo.sama422"}, {"img": "eg2-kids-0.jpg", "t": "غرفة أطفال عالم المرح", "d": "", "kind": "eg", "credit": null}, {"img": "eg2-kids-1.jpg", "t": "غرفة أطفال عالم الاكتشاف والمرح", "d": "", "kind": "eg", "credit": null}, {"img": "eg2-kids-2.jpg", "t": "غرفة نوم شبابي بلمسة التميز", "d": "", "kind": "eg", "credit": null}, {"img": "eg2-kids-3.jpg", "t": "سرير دورين برايم عملي", "d": "", "kind": "eg", "credit": null}, {"img": "eg2-kids-4.jpg", "t": "غرفة نوم الأطفال ميني ستايل", "d": "", "kind": "eg", "credit": null, "img2": "eg2-kids-4b.jpg"}, {"img": "eg2-kids-5.jpg", "t": "غرفة الراحة الشبابية", "d": "", "kind": "eg", "credit": null, "img2": "eg2-kids-5b.jpg"}, {"img": "eg2-kids-6.jpg", "t": "سرير دورين القلعة البيضاء", "d": "", "kind": "eg", "credit": null, "img2": "eg2-kids-6b.jpg"}, {"img": "eg2-kids-7.jpg", "t": "غرفة الأطفال واحة الأحلام", "d": "", "kind": "eg", "credit": null, "img2": "eg2-kids-7b.jpg"}, {"img": "eg2-kids-8.jpg", "t": "سرير دورين بتصميم عصري", "d": "", "kind": "eg", "credit": null, "img2": "eg2-kids-8b.jpg"}, {"t": "غرفة نوم أطفال وشباب ميني", "img": "eg3-kids-0.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg3-kids-0b.jpg"}, {"t": "غرفة أطفال تنبض بحكاية الألوان", "img": "eg3-kids-1.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg3-kids-1b.jpg"}, {"t": "غرفة أطفال راحة الصغار", "img": "eg3-kids-2.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg3-kids-2b.jpg"}, {"t": "غرفة نوم مودرن بلمسة البساطة", "img": "eg3-kids-4.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg3-kids-4b.jpg"}, {"t": "أناقة الطفولة غرفة نوم مودرن", "img": "eg3-kids-5.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg3-kids-5b.jpg"}, {"t": "غرفة دودي غرفة نوم أطفال مودرن", "img": "eg3-kids-6.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg3-kids-6b.jpg"}, {"t": "غرفة أطفال بيبي حكاية الحنان", "img": "eg4-kids-0.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "غرفة نوم للبنات بيتي وردي", "img": "eg4-kids-1.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg4-kids-1b.jpg"}, {"t": "غرفة نوم الشباب ستايل المستقبل", "img": "eg4-kids-2.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "غرفة الشباب العصرية", "img": "eg4-kids-3.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "دريم لاند غرفة نوم مودرن", "img": "eg4-kids-4.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "وايت دريم چاجور غرفة نوم فاخرة", "img": "eg4-kids-5.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "غرفة نوم الشباب الفاخرة", "img": "eg5-kids-1.jpg", "img2": "eg5-kids-2.jpg"}, {"t": "غرفة أطفال ميني عصرية باللون الرمادي", "img": "eg5-kids-3.jpg", "img2": "eg5-kids-4.jpg"}, {"t": "آرت هافن غرفة نوم مودرن", "img": "eg5-kids-6.jpg"}, {"t": "كارمن ديزاين غرفة نوم عصرية", "img": "eg5-kids-7.jpg"}, {"t": "قمر الزمان غرفة أطفال فاخرة", "img": "eg5-kids-8.jpg", "img2": "eg5-kids-9.jpg"}], "cover": "eg-kids-0.jpg"}, {"id": "dining", "name": "غرف السفرة", "prods": [{"img": "eg-dining-0.jpg", "t": "إيميرا غرفة سفرة مودرن", "d": "", "kind": "eg", "credit": null}, {"img": "eg-dining-4.jpg", "t": "غرفة سفرة هارموني رويال", "d": "", "kind": "eg", "credit": null}, {"img": "eg-dining-7.jpg", "t": "سفرة", "d": "", "kind": "eg", "credit": null}, {"img": "eg-dining-8.jpg", "t": "سفرة b-1005", "d": "", "kind": "eg", "credit": null}, {"img": "eg-dining-9.jpg", "t": "سفرة ٢", "d": "", "kind": "eg", "credit": null}, {"img": "eg-dining-10.jpg", "t": "سفرة ٣", "d": "", "kind": "eg", "credit": null}, {"img": "eg-dining-11.jpg", "t": "سفرة ٤", "d": "", "kind": "eg", "credit": null}, {"img": "eg2-dining-1.jpg", "t": "أناقة تيسلا – غرفة سفرة مودرن", "d": "", "kind": "eg", "credit": null, "img2": "eg2-dining-1b.jpg"}, {"img": "eg2-dining-5.jpg", "t": "طاولة طعام فاخرة", "d": "", "kind": "eg", "credit": null}, {"img": "eg2-dining-6.jpg", "t": "غرفة سفرة أستيلا أناقة رمادية بطابع مودرن", "d": "", "kind": "eg", "credit": null, "img2": "eg2-dining-6b.jpg"}, {"img": "eg2-dining-7.jpg", "t": "لمسة الملوك سفرة منسّة", "d": "", "kind": "eg", "credit": null}, {"t": "ترابيزة السفرة مودرن براقة", "img": "eg4-dining-0.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg4-dining-0b.jpg"}, {"t": "غرفة سفرة مودرن مع بار", "img": "eg4-dining-1.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg4-dining-1b.jpg"}, {"t": "ترابيزة سفرة بلاك إيفولت", "img": "eg4-dining-2.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "طاولة سفرة فاخرة عملية", "img": "eg4-dining-3.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg4-dining-3b.jpg"}, {"t": "غرفة سفرة فانيلا لاتيه الأنيقة", "img": "eg4-dining-4.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg4-dining-4b.jpg"}, {"t": "السفرة الملكية ترابيزة طعام دائرية", "img": "eg4-dining-5.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}], "cover": "eg-dining-0.jpg"}, {"id": "corners", "name": "الركنات", "prods": [{"img": "eg-corners-0.jpg", "t": "كيوتو كومفورت ركنة مودرن", "d": "", "kind": "eg", "credit": null, "img2": "eg-corners-0b.jpg"}, {"img": "eg-corners-3.jpg", "t": "لمسة الصفاء ركنة غرفة معيشة", "d": "", "kind": "eg", "credit": null}, {"img": "eg-corners-4.jpg", "t": "أفق الفخامة ركنة حرف L", "d": "", "kind": "eg", "credit": null}, {"img": "eg-corners-5.jpg", "t": "أناقة نوفا ركنة حرف L", "d": "", "kind": "eg", "credit": null}, {"img": "eg-corners-6.jpg", "t": "فخامة إيدج ركنة أمريكي", "d": "", "kind": "eg", "credit": null}, {"img": "eg-corners-7.jpg", "t": "لمسة الهدوء ركنة معيشة", "d": "", "kind": "eg", "credit": null}, {"img": "eg-corners-8.jpg", "t": "لمسة دمشق ركنة معيشة فخمة", "d": "", "kind": "eg", "credit": null}, {"img": "eg-corners-9.jpg", "t": "ركنة اليس", "d": "", "kind": "eg", "credit": null, "img2": "eg-corners-9b.jpg"}, {"img": "eg-corners-10.jpg", "t": "ركنة ايطاليا", "d": "", "kind": "eg", "credit": null, "img2": "eg-corners-10b.jpg"}, {"img": "eg-corners-11.jpg", "t": "ركنة فلوريدا", "d": "", "kind": "eg", "credit": null, "img2": "eg-corners-11b.jpg"}, {"img": "tk-29.jpg", "t": "ركنة بيج مريحة", "d": "ركنة قماش بخدديات صفراء وبوفين مزخرفين.", "kind": "friend", "credit": "تيك توك @abo.sama422"}, {"img": "tk-36.jpg", "t": "ركنة منحنية", "d": "ركنة بقوس ناعم وبوف مزخرف بنفس الطقم.", "kind": "friend", "credit": "تيك توك @abo.sama422"}, {"img": "eg2-corners-0.jpg", "t": "ركنة الأناقة الزرقاء", "d": "", "kind": "eg", "credit": null}, {"img": "eg2-corners-1.jpg", "t": "ركنة الاسترخاء ركنة حرف L فخمة", "d": "", "kind": "eg", "credit": null}, {"img": "eg2-corners-2.jpg", "t": "ركنة مودرن راحة الفانيلا الملكية", "d": "", "kind": "eg", "credit": null}, {"img": "eg2-corners-3.jpg", "t": "أفق الراحة ركنة ليزي بوي مودرن", "d": "", "kind": "eg", "credit": null}, {"img": "eg2-corners-4.jpg", "t": "الراحة الملكية ركنة مودرن", "d": "", "kind": "eg", "credit": null}, {"img": "eg2-corners-5.jpg", "t": "ركنة حرف L كروهات", "d": "", "kind": "eg", "credit": null}, {"img": "eg2-corners-6.jpg", "t": "ركنة روزا ركنة عصرية", "d": "", "kind": "eg", "credit": null}, {"img": "eg2-corners-7.jpg", "t": "ركنة", "d": "", "kind": "eg", "credit": null}, {"img": "eg2-corners-8.jpg", "t": "ركنة ٢", "d": "", "kind": "eg", "credit": null}, {"img": "eg2-corners-9.jpg", "t": "ركنة ٣", "d": "", "kind": "eg", "credit": null}, {"t": "ركنة ليڤينج مود بتصميم عصري", "img": "eg3-corners-0.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "ركنة ايما", "img": "eg3-corners-1.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg3-corners-1b.jpg"}, {"t": "ركنة ميلا", "img": "eg3-corners-2.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg3-corners-2b.jpg"}, {"t": "ركنة 2", "img": "eg3-corners-4.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "ركنة 3", "img": "eg3-corners-5.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "ركنة 4", "img": "eg3-corners-6.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "ركنة سرير أمريكي", "img": "eg5-corners-1.jpg"}, {"t": "ركنة زان مودرن مريحة بتصميم أمريكي", "img": "eg5-corners-2.jpg"}, {"t": "ركنة الأناقة التركوازية", "img": "eg5-corners-3.jpg"}, {"t": "ركنة الاسترخاء العصري", "img": "eg5-corners-4.jpg"}, {"t": "ركنة حرف L بيج فاخرة", "img": "eg5-corners-5.jpg"}], "cover": "eg-corners-0.jpg"}, {"id": "dressing", "name": "الدريسنج روم", "prods": [{"img": "real-wardrobe-front.jpg", "img2": "real-wardrobe-side.jpg", "t": "دولاب بمونتال أسود وأرفف", "d": "من شغلنا الحقيقي: قشرة بني طبيعية، ضلف مونتال أسود في النص بأرفف داخلية وشريط ليد، وضلف جانبية مضلّعة — ويتفصّل على مقاسك.", "kind": "own", "credit": null}, {"img": "eg-dressing-6.jpg", "t": "دولاب ملابس بمرآة", "d": "", "kind": "eg", "credit": null}, {"img": "eg-dressing-7.jpg", "t": "دولاب ملابس مودرن", "d": "", "kind": "eg", "credit": null}, {"img": "eg-dressing-8.jpg", "t": "دريسينج مفتوح عرض 120 سم", "d": "", "kind": "eg", "credit": null}, {"img": "eg-dressing-9.jpg", "t": "دريسينج 200×220 سم", "d": "", "kind": "eg", "credit": null}, {"img": "eg-dressing-10.jpg", "t": "دريسينج", "d": "", "kind": "eg", "credit": null}, {"img": "eg-dressing-11.jpg", "t": "تسريحة", "d": "", "kind": "eg", "credit": null}, {"img": "tk-4.jpg", "t": "دولاب أبيض مدمج", "d": "دولاب حائط أبيض بضلف كاملة لحد السقف.", "kind": "friend", "credit": "تيك توك @abo.sama422"}, {"img": "tk-14.jpg", "t": "دريسنج أثناء التنفيذ", "d": "وحدة دريسنج من شغل الورشة أثناء الشغل عليها.", "kind": "friend", "credit": "تيك توك @abo.sama422"}, {"img": "tk-31.jpg", "t": "دريسنج ركنة بمونتال وليد", "d": "دريسنج حرف L بضلف زجاج غامقة وإضاءة داخلية.", "kind": "friend", "credit": "تيك توك @abo.sama422"}, {"img": "tk-37.jpg", "t": "دريسنج من زاوية الورشة", "d": "نفس وحدة الدريسنج باينة أثناء التركيب.", "kind": "friend", "credit": "تيك توك @abo.sama422"}, {"img": "tk-46.jpg", "t": "من جوه الدولاب", "d": "أرفف وشماعات من جوه الدولاب نفسه.", "kind": "friend", "credit": "تيك توك @abo.sama422"}, {"t": "دولاب ملابس", "img": "eg3-dressing-2.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg3-dressing-2b.jpg"}, {"t": "دولاب دريسينج خزانة الذوق الرفيع حسب الطلب بسعر", "img": "eg3-dressing-4.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "دريسينج مفتوح أبيض", "img": "eg4-dressing-0.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "دريسينج مفتوح بأدراج", "img": "eg4-dressing-1.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "دريسينج مفتوح أسود", "img": "eg4-dressing-2.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "دريسينج مفتوح متناسق", "img": "eg4-dressing-3.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "دريسينج بلمسة خشبية", "img": "eg4-dressing-4.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "دولاب ملابس بأدراج", "img": "eg5-dressing-1.jpg"}, {"t": "دولاب مفتوح من الداخل", "img": "eg5-dressing-2.jpg"}, {"t": "دريسنج مفتوح منظم", "img": "eg5-dressing-3.jpg"}, {"t": "دريسنج مفتوح بأدراج", "img": "eg5-dressing-4.jpg"}, {"t": "دريسنج مفتوح خشب فاتح", "img": "eg5-dressing-5.jpg"}, {"t": "دريسنج صغير مفتوح", "img": "eg5-dressing-6.jpg"}], "cover": "real-wardrobe-front.jpg"}, {"id": "tv", "name": "وحدات التلفزيون", "prods": [{"img": "eg-tv-0.jpg", "t": "عرض ترابيزة تليفزيون و ترابيزة قهوة", "d": "", "kind": "eg", "credit": null}, {"img": "eg-tv-1.jpg", "t": "طقم متكامل لغرفة المعيشة", "d": "", "kind": "eg", "credit": null}, {"img": "eg-tv-2.jpg", "t": "وحدة تلفزيون", "d": "", "kind": "eg", "credit": null, "img2": "eg-tv-2b.jpg"}, {"img": "eg-tv-3.jpg", "t": "وحدة تليفزيون + وحدات تخزين", "d": "", "kind": "eg", "credit": null}, {"img": "eg-tv-4.jpg", "t": "وحدة تليفزيون + وحدة تخزين", "d": "", "kind": "eg", "credit": null}, {"img": "eg-tv-5.jpg", "t": "وحدة تليفزيون 180 سم مع وحدات تخزين", "d": "", "kind": "eg", "credit": null}, {"img": "eg-tv-6.jpg", "t": "وحدة تليفزيون-أرفف-وحدات تخزين", "d": "", "kind": "eg", "credit": null}, {"img": "eg-tv-7.jpg", "t": "وحدة تليفزيون معلقة + أرفف", "d": "", "kind": "eg", "credit": null}, {"img": "eg-tv-8.jpg", "t": "فودا الأنيقة وحدة تلفزيون مودرن", "d": "", "kind": "eg", "credit": null, "img2": "eg-tv-8b.jpg"}, {"img": "eg-tv-9.jpg", "t": "شاين الأنيقة وحدة تلفزيون", "d": "", "kind": "eg", "credit": null}, {"img": "eg-tv-10.jpg", "t": "آسيا وحدة تلفزيون عصرية", "d": "", "kind": "eg", "credit": null, "img2": "eg-tv-10b.jpg"}, {"img": "eg-tv-11.jpg", "t": "أورس وحدة تلفزيون مودرن", "d": "", "kind": "eg", "credit": null, "img2": "eg-tv-11b.jpg"}, {"img": "tk-58.jpg", "t": "مكتبة تلفزيون بيضاء وبني", "d": "وحدة تلفزيون بأرفف علوية وأدراج سفلية.", "kind": "friend", "credit": "تيك توك @abo.sama422"}, {"t": "طقم غرفة المعيشة", "img": "eg3-tv-0.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg3-tv-0b.jpg"}, {"t": "طقم وحدة تليفزيون + ترابيزة قهوة", "img": "eg3-tv-1.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "وحدة تليفزيون+وحدة تخزين+أرفف", "img": "eg3-tv-2.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "تيسلا وحدة تلفزيون فخمة", "img": "eg3-tv-3.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg3-tv-3b.jpg"}, {"t": "مكتبة تي في لندن", "img": "eg3-tv-4.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "مكتبة تلفزيون حائطية فاخرة", "img": "eg5-tv-1.jpg"}], "cover": "eg-tv-0.jpg"}, {"id": "buffet", "name": "البوفيهات", "prods": [{"img": "eg-buffet-0.jpg", "t": "كوفي كورنر (بوفيه صغير) سم", "d": "", "kind": "eg", "credit": null}, {"img": "eg-buffet-1.jpg", "t": "بوفيه بتصميم أبيض عرض 170 سم", "d": "", "kind": "eg", "credit": null}, {"img": "eg-buffet-2.jpg", "t": "بوفيه أبيض عرض 170 سم", "d": "", "kind": "eg", "credit": null}, {"img": "eg-buffet-3.jpg", "t": "بوفيه عرض 200 سم مع مرآة أنيقة", "d": "", "kind": "eg", "credit": null}, {"img": "eg-buffet-4.jpg", "t": "بوفيه مودرن عرض150 سم", "d": "", "kind": "eg", "credit": null}, {"img": "eg-buffet-5.jpg", "t": "بوفيه", "d": "", "kind": "eg", "credit": null}, {"img": "eg-buffet-6.jpg", "t": "بوفيه ٢", "d": "", "kind": "eg", "credit": null}, {"img": "eg-buffet-7.jpg", "t": "بوفيه b-1077", "d": "", "kind": "eg", "credit": null}, {"img": "eg-buffet-8.jpg", "t": "كونسول روكان", "d": "", "kind": "eg", "credit": null}, {"img": "eg-buffet-9.jpg", "t": "كونسول نيروز", "d": "", "kind": "eg", "credit": null, "img2": "eg-buffet-9b.jpg"}, {"img": "eg-buffet-x0.jpg", "t": "سونومو إليغانس كونسول سفرة", "d": "", "kind": "eg", "credit": null}, {"img": "eg-buffet-x1.jpg", "t": "باس فيفو إليغانس بوفيه سفرة", "d": "", "kind": "eg", "credit": null}, {"img": "eg-buffet-x2.jpg", "t": "بوفيه ستونجريس الفاخر", "d": "", "kind": "eg", "credit": null}, {"img": "eg-buffet-x3.jpg", "t": "كايو الأنيق بوفيه وكونسول مودرن", "d": "", "kind": "eg", "credit": null}, {"img": "eg2-buffet-0.jpg", "t": "نيش عصري فاخر بواجهة زجاجية", "d": "", "kind": "eg", "credit": null}, {"img": "eg2-buffet-2.jpg", "t": "نيش سفرة أناقة الشرق", "d": "", "kind": "eg", "credit": null}, {"t": "كيانو إليغانس بوفيه تلفزيون", "img": "eg3-buffet-2.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg3-buffet-2b.jpg"}, {"t": "بوفيه خشب فاتح مودرن", "img": "eg4-buffet-0.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "بوفيه أبيض لامع", "img": "eg4-buffet-1.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "بوفيه بيج بأرجل خشبية", "img": "eg4-buffet-2.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "بوفيه طويل بلونين", "img": "eg4-buffet-3.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "ركنة قهوة – a-283", "img": "eg5-buffet-1.jpg"}, {"t": "بوفيه أبيض مودرن", "img": "eg5-buffet-2.jpg"}, {"t": "كونسول ذهبي فاخر", "img": "eg5-buffet-3.jpg"}, {"t": "بوفيه صغير خشب طبيعي", "img": "eg5-buffet-4.jpg"}], "cover": "eg-buffet-0.jpg"}, {"id": "offices", "name": "المكاتب والمكتبات", "prods": [{"img": "eg-offices-0.jpg", "t": "مكتب مقاس متر", "d": "", "kind": "eg", "credit": null, "img2": "eg-offices-0b.jpg"}, {"img": "eg-offices-1.jpg", "t": "مكتب 110*75", "d": "", "kind": "eg", "credit": null}, {"img": "eg-offices-2.jpg", "t": "مكتب 130*110 سم", "d": "", "kind": "eg", "credit": null}, {"img": "eg-offices-3.jpg", "t": "مكتبة حائط", "d": "", "kind": "eg", "credit": null}, {"img": "eg-offices-4.jpg", "t": "مكتبة خشب للحائط", "d": "", "kind": "eg", "credit": null}, {"img": "eg-offices-5.jpg", "t": "مكتبة مودرن", "d": "", "kind": "eg", "credit": null}, {"img": "eg-offices-6.jpg", "t": "مكتب مقاس متر ٢", "d": "", "kind": "eg", "credit": null}, {"img": "eg-offices-7.jpg", "t": "مكتبه خشب بسيطه", "d": "", "kind": "eg", "credit": null}, {"img": "eg-offices-8.jpg", "t": "مكتب بوحدة أدراج مقاس متر", "d": "", "kind": "eg", "credit": null}, {"img": "eg-offices-9.jpg", "t": "مكتب خشب كونتر و زان", "d": "", "kind": "eg", "credit": null}, {"t": "مكتب ابيض ورمادي", "img": "eg3-offices-0.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "مكتب عمل مودرن", "img": "eg5-offices-1.jpg"}, {"t": "مكتبة أرفف بيضاء", "img": "eg5-offices-6.jpg"}, {"t": "مكتبة أرفف عصرية", "img": "eg5-offices-7.jpg"}, {"t": "مكتبة أرفف طويلة", "img": "eg5-offices-8.jpg"}, {"t": "مكتبة خشب وبيج", "img": "eg5-offices-9.jpg"}, {"t": "مكتبة أرفف بدولاب", "img": "eg5-offices-12.jpg"}], "cover": "eg-offices-0.jpg"}, {"id": "shoes", "name": "الجزامات", "prods": [{"img": "real-shoe-cabinet.jpg", "t": "جزامة بني بضلف سادة", "d": "من شغلنا الحقيقي: جزء واطي بضلفتين وجزء عالي بدرجين وضلفة، ضلف سادة بحروف مدوّرة ومقابض غامقة.", "kind": "own", "credit": null}, {"img": "eg-shoes-0.jpg", "t": "جزامة خشب مقاس 100سم", "d": "", "kind": "eg", "credit": null}, {"img": "eg-shoes-1.jpg", "t": "جزامة عرض 90 سم", "d": "", "kind": "eg", "credit": null}, {"img": "eg-shoes-2.jpg", "t": "وحدة أحذية من الخشب", "d": "", "kind": "eg", "credit": null, "img2": "eg-shoes-2b.jpg"}, {"img": "eg-shoes-3.jpg", "t": "وحدة تخزين أحذية عرض 130سم", "d": "", "kind": "eg", "credit": null}, {"img": "eg-shoes-4.jpg", "t": "وحدة أحذية مودرن", "d": "", "kind": "eg", "credit": null, "img2": "eg-shoes-4b.jpg"}, {"img": "eg-shoes-5.jpg", "t": "خزانة أحذية عصرية بعرض 150 سم", "d": "", "kind": "eg", "credit": null}, {"img": "eg-shoes-6.jpg", "t": "جزامة", "d": "", "kind": "eg", "credit": null}, {"img": "eg-shoes-7.jpg", "t": "جزامة ٢", "d": "", "kind": "eg", "credit": null}, {"img": "eg-shoes-8.jpg", "t": "جزامة ٣", "d": "", "kind": "eg", "credit": null}, {"img": "eg-shoes-9.jpg", "t": "جزامه آنا", "d": "", "kind": "eg", "credit": null, "img2": "eg-shoes-9b.jpg"}, {"img": "eg-shoes-10.jpg", "t": "جزامه راوتر", "d": "", "kind": "eg", "credit": null, "img2": "eg-shoes-10b.jpg"}, {"img": "eg-shoes-11.jpg", "t": "جزامه كاريس", "d": "", "kind": "eg", "credit": null}, {"img": "eg-shoes-13.jpg", "t": "جزامه ماريا", "d": "", "kind": "eg", "credit": null, "img2": "eg-shoes-13b.jpg"}, {"img": "eg2-shoes-0.jpg", "t": "جزامة البيت المرتب", "d": "", "kind": "eg", "credit": null}, {"img": "eg2-shoes-1.jpg", "t": "جزامة مودرن تعكس روعة الترتيب", "d": "", "kind": "eg", "credit": null}, {"img": "eg2-shoes-2.jpg", "t": "جزامة مدخل الدار الفاخرة", "d": "", "kind": "eg", "credit": null}, {"img": "eg2-shoes-3.jpg", "t": "أرفف عصرية خزانة أحذية عملية", "d": "", "kind": "eg", "credit": null}, {"img": "eg2-shoes-4.jpg", "t": "خزانة أحذية بتصميم تركي فاخر", "d": "", "kind": "eg", "credit": null}, {"img": "eg2-shoes-5.jpg", "t": "الأناقة المزدوجة جزامة بمقعد فاخرة", "d": "", "kind": "eg", "credit": null}, {"img": "eg2-shoes-6.jpg", "t": "بياض اللؤلؤ جزامة أحذية عصرية", "d": "", "kind": "eg", "credit": null}, {"t": "جزامة مودرن مقاس 150 سم", "img": "eg3-shoes-0.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg3-shoes-0b.jpg"}, {"t": "جزامه اوميجا", "img": "eg3-shoes-1.jpg", "desc": "تفصيل على المقاس – خشب طبيعي", "img2": "eg3-shoes-1b.jpg"}, {"t": "جزامه هيلدا", "img": "eg3-shoes-2.jpg", "desc": "تفصيل على المقاس – خشب طبيعي"}, {"t": "جزامة – a-246", "img": "eg5-shoes-1.jpg"}, {"t": "جزامة – a-247", "img": "eg5-shoes-2.jpg"}, {"t": "جزامة – a-252", "img": "eg5-shoes-3.jpg"}, {"t": "جزامة – a-255", "img": "eg5-shoes-4.jpg"}, {"t": "جزامة – a-256", "img": "eg5-shoes-5.jpg"}, {"t": "جزامة – a-257", "img": "eg5-shoes-6.jpg"}, {"t": "جزامة – a-260", "img": "eg5-shoes-7.jpg"}], "cover": "real-shoe-cabinet.jpg"}];
-function waLink(msg){ return 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent(msg); }
-var GEN = 'أهلاً الحمد للموبيليا، عايز أستفسر عن ';
-['wa-head','wa-hero','wa-float'].forEach(function(id){ document.getElementById(id).href = waLink('أهلاً الحمد للموبيليا، عايز أستفسر عن منتجاتكم'); });
+<div class="toast" id="toast" role="status"></div>
 
-function subOf(p){
-  if(p.kind==='own') return 'من شغلنا الحقيقي — ويتفصّل على مقاسك';
-  if(p.kind==='friend') return 'تصميم يتنفذ تفصيل على مقاسك';
-  return 'تفصيل على المقاس — خشب طبيعي';
-}
-
-/* tiles */
-var tiles = document.getElementById('tiles-grid');
-CATS.forEach(function(c, ti){
-  var a = document.createElement('a');
-  a.className = 'tile'; a.href = '#sec-' + c.id;
-  a.innerHTML = '<img loading="lazy" src="images/' + c.cover + '" alt="' + c.name + '"><span class="chip"><b>' + c.name + '</b><span class="tnum">( ' + String(ti + 1).padStart(2, '0') + ' )</span></span>';
-  tiles.appendChild(a);
-});
-
-/* featured own */
-var feat = document.getElementById('feat-grid');
-CATS.forEach(function(c){
-  c.prods.forEach(function(p, j){
-    if(p.kind !== 'own') return;
-    var b = document.createElement('button');
-    b.className = 'feat-card';
-    b.innerHTML = '<span class="im"><img loading="lazy" src="images/' + p.img + '" alt="' + p.t + '"></span><span class="tx"><span class="badge">من شغلنا</span><h3>' + p.t + '</h3><p>' + (p.d || '') + '</p></span>';
-    b.addEventListener('click', function(){ openSheet(c, j); });
-    feat.appendChild(b);
-  });
-});
-
-/* catalog */
-var main = document.getElementById('catalog');
-CATS.forEach(function(c, i){
-  var sec = document.createElement('section');
-  sec.className = 'block'; sec.id = 'sec-' + c.id; sec.style.paddingTop = '34px';
-  var grid = c.prods.map(function(p, j){
-    return '<button class="card" data-c="' + i + '" data-p="' + j + '"><span class="im"><img loading="lazy" src="images/' + p.img + '" alt="' + p.t + '"></span><span class="tx">' +
-      (p.kind==='own' ? '<span class="badge">من شغلنا</span>' : '') +
-      '<h3>' + p.t + '</h3><p class="sub">' + subOf(p) + '</p><span class="go">اطلبها واتساب</span></span></button>';
-  }).join('');
-  sec.innerHTML = '<div class="wrap"><div class="sec-head"><span class="no">( ' + (i+1) + ' )</span><h2>' + c.name + '</h2><span class="rule"></span></div><div class="grid">' + grid + '</div></div>';
-  main.appendChild(sec);
-});
-main.addEventListener('click', function(e){
-  var card = e.target.closest('.card');
-  if(card) openSheet(CATS[+card.dataset.c], +card.dataset.p);
-});
-
-/* detail sheet */
-var sheet = document.getElementById('sheet'), stageImg = document.getElementById('stage-img'),
-    dots = document.getElementById('dots'), cur = null;
-function viewsOf(p){ var v = [p.img]; if(p.img2) v.push(p.img2); if(p.more) v = v.concat(p.more); return v; }
-function openSheet(cat, j){
-  var p = cat.prods[j];
-  cur = { cat: cat, p: p, views: viewsOf(p), view: 0 };
-  document.getElementById('sheet-cat').textContent = '( ' + cat.id.toUpperCase() + ' — ' + (j+1) + ' )';
-  document.getElementById('sheet-catname').textContent = cat.name;
-  document.getElementById('sheet-title').textContent = p.t;
-  document.getElementById('sheet-desc').textContent = p.d || 'تصميم من السوق المصري يتنفذ عندنا تفصيل على مقاس بيتك، بالخامة واللون اللي تختاره — خشب طبيعي وتشطيب نضيف يعيش معاك.';
-  document.getElementById('sheet-badge').style.display = p.kind==='own' ? 'inline-block' : 'none';
-  document.getElementById('sheet-wa').href = waLink(GEN + '«' + p.t + '» من قسم ' + cat.name);
-  showView(0);
-  sheet.classList.add('open');
-  document.body.style.overflow = 'hidden';
-  sheet.scrollTop = 0;
-}
-function showView(k){
-  cur.view = (k + cur.views.length) % cur.views.length;
-  stageImg.src = 'images/' + cur.views[cur.view];
-  stageImg.alt = cur.p.t;
-  dots.innerHTML = cur.views.map(function(_, i){ return '<i class="' + (i===cur.view?'on':'') + '"></i>'; }).join('');
-  var multi = cur.views.length > 1;
-  document.getElementById('v-prev').style.display = multi ? 'block' : 'none';
-  document.getElementById('v-next').style.display = multi ? 'block' : 'none';
-}
-document.getElementById('v-prev').addEventListener('click', function(){ showView(cur.view - 1); });
-document.getElementById('v-next').addEventListener('click', function(){ showView(cur.view + 1); });
-document.getElementById('sheet-close').addEventListener('click', closeSheet);
-function closeSheet(){ sheet.classList.remove('open'); document.body.style.overflow = ''; closeViewer(); }
-var sx = null;
-document.getElementById('stage').addEventListener('touchstart', function(e){ sx = e.touches[0].clientX; }, {passive:true});
-document.getElementById('stage').addEventListener('touchend', function(e){
-  if(sx === null || !cur || cur.views.length < 2) return;
-  var dx = e.changedTouches[0].clientX - sx;
-  if(Math.abs(dx) > 42) showView(cur.view + (dx < 0 ? 1 : -1));
-  sx = null;
-}, {passive:true});
-stageImg.addEventListener('click', function(){ openViewer(); });
-
-/* viewer with pinch zoom */
-var viewer = document.getElementById('viewer'), vimg = document.getElementById('vimg'), vstage = document.getElementById('vstage');
-var sc = 1, tx = 0, ty = 0, lastDist = 0, lastTap = 0, drag = null;
-function applyT(){ vimg.style.transform = 'translate(' + tx + 'px,' + ty + 'px) scale(' + sc + ')'; }
-function resetT(){ sc = 1; tx = 0; ty = 0; applyT(); }
-function openViewer(){
-  if(!cur) return;
-  vimg.src = 'images/' + cur.views[cur.view];
-  document.getElementById('vcount').textContent = (cur.view + 1) + ' / ' + cur.views.length;
-  var multi = cur.views.length > 1;
-  document.getElementById('vv-prev').style.display = multi ? 'block' : 'none';
-  document.getElementById('vv-next').style.display = multi ? 'block' : 'none';
-  resetT();
-  viewer.classList.add('open');
-}
-function closeViewer(){ viewer.classList.remove('open'); }
-document.getElementById('viewer-close').addEventListener('click', closeViewer);
-function vNav(d){
-  showView(cur.view + d);
-  vimg.src = 'images/' + cur.views[cur.view];
-  document.getElementById('vcount').textContent = (cur.view + 1) + ' / ' + cur.views.length;
-  resetT();
-}
-document.getElementById('vv-prev').addEventListener('click', function(){ vNav(-1); });
-document.getElementById('vv-next').addEventListener('click', function(){ vNav(1); });
-vstage.addEventListener('touchstart', function(e){
-  if(e.touches.length === 2){ lastDist = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY); drag = null; }
-  else if(e.touches.length === 1){ drag = { x: e.touches[0].clientX - tx, y: e.touches[0].clientY - ty, sx: e.touches[0].clientX }; }
-}, {passive:true});
-vstage.addEventListener('touchmove', function(e){
-  if(e.touches.length === 2){
-    var d = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
-    if(lastDist) { sc = Math.min(4, Math.max(1, sc * d / lastDist)); applyT(); }
-    lastDist = d;
-  } else if(e.touches.length === 1 && drag && sc > 1){
-    tx = e.touches[0].clientX - drag.x; ty = e.touches[0].clientY - drag.y; applyT();
-  }
-}, {passive:true});
-vstage.addEventListener('touchend', function(e){
-  var now = Date.now();
-  if(e.touches.length === 0 && drag && sc === 1 && cur && cur.views.length > 1){
-    var dx = e.changedTouches[0].clientX - drag.sx;
-    if(Math.abs(dx) > 55) vNav(dx < 0 ? 1 : -1);
-  }
-  if(now - lastTap < 300 && e.touches.length === 0){ if(sc > 1){ resetT(); } else { sc = 2.2; applyT(); } }
-  lastTap = now; drag = null; lastDist = 0;
-  if(sc <= 1){ tx = 0; ty = 0; applyT(); }
-}, {passive:true});
-vstage.addEventListener('wheel', function(e){
-  e.preventDefault();
-  sc = Math.min(4, Math.max(1, sc - Math.sign(e.deltaY) * 0.22));
-  if(sc <= 1){ tx = 0; ty = 0; }
-  applyT();
-}, {passive:false});
-document.getElementById('sheet-zoom').addEventListener('click', openViewer);
-document.addEventListener('keydown', function(e){
-  if(e.key === 'Escape'){ if(viewer.classList.contains('open')) closeViewer(); else if(sheet.classList.contains('open')) closeSheet(); }
-  if(viewer.classList.contains('open')){ if(e.key === 'ArrowLeft') vNav(1); if(e.key === 'ArrowRight') vNav(-1); }
-});
-
-/* ===== Category navigation ===== */
-var curCat = null;
-function openCat(id, push) {
-  curCat = id;
-  document.querySelectorAll('#catalog section').forEach(function(s){ s.classList.toggle('active-sec', s.id === 'sec-' + id); });
-  var c = null;
-  CATS.forEach(function(x){ if (x.id === id) c = x; });
-  if (c) {
-    document.getElementById('catbar-name').textContent = c.name;
-  }
-  document.body.dataset.view = 'cat';
-  window.scrollTo(0, 0);
-  if (push !== false) history.pushState({cat: id}, '');
-}
-function closeCat() {
-  curCat = null;
-  document.body.dataset.view = 'home';
-  var t = document.getElementById('tiles');
-  if (t) t.scrollIntoView();
-}
-document.querySelectorAll('.tile').forEach(function(a){
-  a.addEventListener('click', function(e){
-    e.preventDefault();
-    openCat(a.getAttribute('href').slice(5));
-  });
-});
-document.getElementById('cat-back').addEventListener('click', function(){
-  if (history.state && history.state.cat) history.back(); else closeCat();
-});
-window.addEventListener('popstate', function(e){
-  if (!e.state || !e.state.cat) { if (curCat) closeCat(); }
-  else openCat(e.state.cat, false);
-});
-document.querySelectorAll('a[href^="#"]').forEach(function(a){
-  if (a.classList.contains('tile')) return;
-  a.addEventListener('click', function(e){
-    var target = document.querySelector(a.getAttribute('href'));
-    if (!target) return;
-    if (document.body.dataset.view === 'cat') {
-      e.preventDefault();
-      curCat = null;
-      document.body.dataset.view = 'home';
-      history.pushState({}, '');
-      setTimeout(function(){ target.scrollIntoView(); }, 30);
-    }
-  });
-});
-</script>
+<script src="data.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
