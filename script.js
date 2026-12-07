@@ -364,7 +364,7 @@ function matCard(item, kind){
   a.setAttribute('aria-label', 'تفاصيل ' + item.name);
   var rowLab = kind === 'wood' ? 'بيتستخدم في' : 'الشكل';
   var rowVal = kind === 'wood' ? item.uses : item.look;
-  a.innerHTML = '<span class="im"><img loading="lazy" src="images/' + item.img + '" alt="' + item.alt + '"></span><div class="tx">' +
+  a.innerHTML = '<span class="icwrap"><svg class="ic"><use href="#' + item.icon + '"/></svg></span><div class="tx">' +
     '<h4>' + item.name + '</h4><p>' + item.intro + '</p>' +
     '<div class="mrow"><b>' + rowLab + '</b><span>' + rowVal + '</span></div>' +
     '<span class="more">دوس هنا للتفاصيل والمميزات</span></div>';
@@ -379,9 +379,7 @@ FINISHES.forEach(function(f){ $('finishes-grid').appendChild(matCard(f, 'finish'
 var matModal = $('mat-modal');
 function openMatModal(kind, item){
   $('mm-kind').textContent = kind === 'wood' ? 'الأخشاب والخامات' : 'التشطيبات النهائية';
-  var im = $('mm-img');
-  im.src = 'images/' + item.img; im.alt = item.alt;
-  delete im.dataset.fbk;
+  $('mm-use').setAttribute('href', '#' + item.icon);
   $('mm-name').textContent = item.name;
   $('mm-intro').textContent = item.intro;
   var rows = [];
