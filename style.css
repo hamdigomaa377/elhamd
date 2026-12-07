@@ -476,7 +476,7 @@ body.has-mouse .card:hover .im img.alt,body.has-mouse .feat-card:hover .im img.a
 .craft-it span{font-size:13.5px;color:var(--mut)}
 
 /* ===== v14: بصمة الحرفة — ختم الورشة ===== */
-.stamp-row{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:26px;border-top:1px solid rgba(244,240,232,.25);padding-top:24px}
+.stamp-row{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;margin-top:26px;border-top:1px solid rgba(244,240,232,.25);padding-top:24px}
 .stamp{width:88px;height:88px;border:2px solid var(--brass2);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--brass2);position:relative;flex:0 0 auto;transform:rotate(-6deg)}
 .stamp::after{content:"";position:absolute;inset:5px;border:1px solid rgba(200,164,104,.65);border-radius:50%}
 .stamp span{font-size:12px;font-weight:700;letter-spacing:.05em}
@@ -493,7 +493,7 @@ body.has-mouse .card:hover .im img.alt,body.has-mouse .feat-card:hover .im img.a
 body.no-motion *,body.no-motion *::before,body.no-motion *::after{animation:none!important;transition:none!important}
 body.gsap-mq .mq-in{animation:none}
 @media (max-width:560px){
-  .stamp-row{gap:12px}
+  .stamp-row{gap:12px;padding-bottom:84px}
   .motion-btn{margin-inline-start:0}
 }
 
