@@ -10,6 +10,8 @@ var PLACEHOLDER = 'placeholder.jpg';
 var STYLE_L = {modern:'مودرن', neo:'نيوكلاسيك', classic:'كلاسيك', mix:'مزيج مودرن ونيوكلاسيك'};
 var MAT_L = {zan:'خشب زان', mdf:'MDF', metal:'معدن', marble:'رخام', glass:'زجاج', veneer:'قشرة طبيعية', contre:'كونتر', steel:'ستانلس ستيل', alum:'ألومنيوم'};
 var CAT_ICON = {salons:'i-sofa', bedrooms:'i-bed', kids:'i-kids', dining:'i-dining', corners:'i-corner', dressing:'i-wardrobe', tv:'i-tv', buffet:'i-buffet', offices:'i-desk', shoes:'i-shoe'};
+var CAT_TAG = {salons:'أنتريهات وطقم صالونات فخمة', bedrooms:'غرف نوم كاملة على مقاسك', kids:'غرف أطفال عملية ومبهجة', dining:'طقم سفرة يجمع العيلة', corners:'ركنات عائلية واسعة ومريحة', dressing:'دواليب ودريسنج بتفصيل دقيق', tv:'مكتبات ووحدات تي في عصرية', buffet:'بوفيهات ونيش من الخشب الطبيعي', offices:'مكاتب ومكتبات للبيت والشغل', shoes:'جزامات خشب بتصميمات عملية'};
+var TILE_WIDE = {salons:1, dining:1};
 function $(id){ return document.getElementById(id); }
 function waLink(msg){ return 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent(msg); }
 var GEN = 'أهلاً الحمد للموبيليا، عايز أستفسر عن ';
@@ -79,8 +81,10 @@ function subOf(p){
 var tiles = $('tiles-grid');
 CATS.forEach(function(c){
   var a = document.createElement('a');
-  a.className = 'tile'; a.href = '#sec-' + c.id;
-  a.innerHTML = '<img loading="lazy" src="images/' + c.cover + '" alt="قسم ' + c.name + ' في الحمد للموبيليا"><span class="chip"><svg class="ic"><use href="#' + (CAT_ICON[c.id] || 'i-sofa') + '"/></svg><b>' + c.name + '</b><span class="go-arrow">←</span></span>';
+  a.className = 'tile' + (TILE_WIDE[c.id] ? ' wide' : ''); a.href = '#sec-' + c.id;
+  a.innerHTML = '<img loading="lazy" src="images/' + c.cover + '" alt="قسم ' + c.name + ' في الحمد للموبيليا"><span class="t-veil"></span>' +
+    '<span class="t-ic"><svg class="ic"><use href="#' + (CAT_ICON[c.id] || 'i-sofa') + '"/></svg></span>' +
+    '<span class="t-meta"><b>' + c.name + '</b><small>' + (CAT_TAG[c.id] || '') + '</small><span class="t-go">تصفح القسم <i>←</i></span></span>';
   tiles.appendChild(a);
 });
 
