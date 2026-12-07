@@ -12,7 +12,7 @@
 <body data-view="home">
 
 <!-- ===== مكتبة الأيقونات (SVG مرسومة ذاتيًا — بلا أي ملفات خارجية) ===== -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<svg class="sprite" width="0" height="0" aria-hidden="true"><defs>
 <symbol id="i-bed" viewBox="0 0 24 24"><path d="M5 11V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v6"/><rect x="8" y="5.2" width="8" height="3.4"/><path d="M3 18v-4.5A1.5 1.5 0 0 1 4.5 12h15A1.5 1.5 0 0 1 21 13.5V18"/><path d="M3 15.5h18"/><path d="M5.5 18v2M18.5 18v2"/></symbol>
 <symbol id="i-kids" viewBox="0 0 24 24"><path d="M5 3v18M19 3v18"/><path d="M5 9.5h14"/><path d="M5 17h14"/><path d="M5 6h8"/><path d="M15.5 9.5V17"/><path d="M15.5 12.2h3.5M15.5 14.8h3.5"/></symbol>
 <symbol id="i-sofa" viewBox="0 0 24 24"><path d="M5 11V6.5A2.5 2.5 0 0 1 7.5 4h9A2.5 2.5 0 0 1 19 6.5V11"/><path d="M12 4.2V9"/><path d="M2.8 13.2a2.3 2.3 0 0 1 4.4-.6c.5.4.8 1 .8 1.9V16"/><path d="M21.2 13.2a2.3 2.3 0 0 0-4.4-.6c-.5.4-.8 1-.8 1.9V16"/><path d="M4 16v2.8h16V16"/><path d="M12 13.8v2.2"/><path d="M6 18.8V21M18 18.8V21"/></symbol>
@@ -48,51 +48,52 @@
 <!-- ===== الهيدر ===== -->
 <header class="site" id="site-head"><div class="wrap">
   <button class="burger" id="menu-open" type="button" aria-label="افتح القائمة" aria-expanded="false" aria-controls="drawer"><svg class="ic"><use href="#i-menu"/></svg></button>
-  <a class="logo" href="#">الحمد للموبيليا<small>أثاث فاخر — تفصيل على المقاس</small></a>
+  <a class="logo" href="#"><span data-i18n="brand">الحمد للموبيليا</span><small data-i18n="logo_sub">أثاث فاخر — تفصيل على المقاس</small></a>
   <nav class="main">
-    <a href="#tiles">المجموعات</a><a href="#own">من شغلنا</a><a href="#materials">الخامات والتشطيبات</a><a href="#order">اطلب تفصيل</a><a href="#faq">الأسئلة الشائعة</a>
+    <a href="#tiles" data-i18n="nav_cats">المجموعات</a><a href="#own" data-i18n="nav_own">من شغلنا</a><a href="#materials" data-i18n="nav_mats">الخامات والتشطيبات</a><a href="#order" data-i18n="nav_order">اطلب تفصيل</a><a href="#faq" data-i18n="nav_faq">الأسئلة الشائعة</a>
   </nav>
-  <a class="btn ink sm" id="wa-head" target="_blank" rel="noopener" style="margin-inline-start:auto">واتساب</a>
+  <button class="lang-btn" id="lang-toggle" type="button" aria-label="Language">EN</button>
+    <a class="btn ink sm" id="wa-head" target="_blank" rel="noopener" data-i18n="wa">واتساب</a>
 </div></header>
 
 <!-- ===== قائمة الموبايل (Drawer) ===== -->
 <div class="ovl" id="ovl"></div>
 <aside class="drawer" id="drawer" aria-label="قائمة التنقل">
   <div class="d-head">
-    <span class="d-brand">الحمد <span class="b">للموبيليا</span></span>
+    <span class="d-brand" data-i18n-html="brand_split">الحمد <span class="b">للموبيليا</span></span>
     <button class="xbtn sm" id="menu-close" type="button" aria-label="اقفل القائمة"><svg class="ic"><use href="#i-close"/></svg></button>
   </div>
-  <p class="d-lab">الأقسام</p>
+  <p class="d-lab" data-i18n="drawer_cats">الأقسام</p>
   <nav class="d-cats" id="drawer-cats"></nav>
-  <p class="d-lab">تصفح الموقع</p>
+  <p class="d-lab" data-i18n="drawer_browse">تصفح الموقع</p>
   <nav class="d-links">
-    <a class="dlink" href="#own">من شغلنا</a>
-    <a class="dlink" href="#materials">الخامات والتشطيبات</a>
-    <a class="dlink" href="#order">اطلب تفصيل</a>
-    <a class="dlink" href="#faq">الأسئلة الشائعة</a>
+    <a class="dlink" href="#own" data-i18n="nav_own">من شغلنا</a>
+    <a class="dlink" href="#materials" data-i18n="nav_mats">الخامات والتشطيبات</a>
+    <a class="dlink" href="#order" data-i18n="nav_order">اطلب تفصيل</a>
+    <a class="dlink" href="#faq" data-i18n="nav_faq">الأسئلة الشائعة</a>
   </nav>
   <div class="d-foot">
-    <a class="btn brass" id="wa-drawer" target="_blank" rel="noopener"><svg class="ic fill"><use href="#i-wa"/></svg>كلمنا واتساب</a>
-    <p class="d-note">تفصيل على المقاس — شحن لجميع المحافظات</p>
+    <a class="btn brass" id="wa-drawer" target="_blank" rel="noopener"><svg class="ic fill"><use href="#i-wa"/></svg><span data-i18n="wa_chat">كلمنا واتساب</span></a>
+    <p class="d-note" data-i18n="drawer_note">تفصيل على المقاس — شحن لجميع المحافظات</p>
   </div>
 </aside>
 
 <!-- ===== الواجهة ===== -->
 <div class="hero">
   <div class="panel">
-    <p class="kick">معرض أثاث — وتفصيل حسب الطلب</p>
-    <h1>الحمد<br><span class="b">للموبيليا</span></h1>
-    <p>أثاث يليق بذوقك الرفيع — تشكيلة مختارة من السوق المصري: صالونات وغرف نوم وسفرات وركنات بخشب زان طبيعي وتقفيل مميز، تتفصّل على مقاس بيتك على إيد نجارين متخصصين.</p>
+    <p class="kick" data-i18n="hero_kick">معرض أثاث — وتفصيل حسب الطلب</p>
+    <h1 data-i18n-html="brand_split">الحمد<br><span class="b">للموبيليا</span></h1>
+    <p data-i18n="hero_p">أثاث يليق بذوقك الرفيع — تشكيلة مختارة من السوق المصري: صالونات وغرف نوم وسفرات وركنات بخشب زان طبيعي وتقفيل مميز، تتفصّل على مقاس بيتك على إيد نجارين متخصصين.</p>
     <div class="cta">
-      <a class="btn brass" href="#tiles">استكشف المجموعات</a>
-      <a class="btn light" id="wa-hero" target="_blank" rel="noopener">كلمنا واتساب</a>
+      <a class="btn brass" href="#tiles" data-i18n="hero_explore">استكشف المجموعات</a>
+      <a class="btn light" id="wa-hero" target="_blank" rel="noopener" data-i18n="wa_chat">كلمنا واتساب</a>
     </div>
     <div class="stats">
-      <div><b>زان طبيعي</b><span>خامات أصلية</span></div>
-      <div><b>على مقاسك</b><span>تفصيل حسب الطلب</span></div>
+      <div><b data-i18n="stat1_b">زان طبيعي</b><span data-i18n="stat1_s">خامات أصلية</span></div>
+      <div><b data-i18n="stat2_b">على مقاسك</b><span data-i18n="stat2_s">تفصيل حسب الطلب</span></div>
     </div>
   </div>
-  <div class="photo"><img src="images/eg2-bedrooms-5.jpg" alt="غرفة نوم فاخرة من تشكيلة الحمد للموبيليا"></div>
+  <div class="photo"><img src="images/eg2-bedrooms-5.jpg" fetchpriority="high" decoding="async" alt="غرفة نوم فاخرة من تشكيلة الحمد للموبيليا"></div>
 </div>
 
 <div class="mq" aria-hidden="true"><div class="mq-in">
@@ -101,156 +102,169 @@
 </div></div>
 
 <div class="trust"><div class="wrap">
-  <div><svg class="ic"><use href="#i-truck"/></svg>شحن لجميع المحافظات<span>توصيل لحد باب البيت</span></div>
-  <div><svg class="ic"><use href="#i-flag"/></svg>صناعة مصرية<span>من ورشنا مباشرة</span></div>
-  <div><svg class="ic"><use href="#i-shield"/></svg>تقفيل مميز<span>تشطيب نضيف من ورشتنا</span></div>
-  <div><svg class="ic"><use href="#i-wood"/></svg>خشب زان طبيعي<span>خامة تعيش سنين</span></div>
+  <div><svg class="ic"><use href="#i-truck"/></svg><span class="tt" data-i18n="trust1">شحن لجميع المحافظات</span><span data-i18n="trust1_s">توصيل لحد باب البيت</span></div>
+  <div><svg class="ic"><use href="#i-flag"/></svg><span class="tt" data-i18n="trust2">صناعة مصرية</span><span data-i18n="trust2_s">من ورشنا مباشرة</span></div>
+  <div><svg class="ic"><use href="#i-shield"/></svg><span class="tt" data-i18n="trust3">تقفيل مميز</span><span data-i18n="trust3_s">تشطيب نضيف من ورشتنا</span></div>
+  <div><svg class="ic"><use href="#i-wood"/></svg><span class="tt" data-i18n="trust4">خشب زان طبيعي</span><span data-i18n="trust4_s">خامة تعيش سنين</span></div>
 </div></div>
 
 <!-- ===== بلاطات الأقسام ===== -->
 <section class="block" id="tiles"><div class="wrap">
-  <div class="sec-head"><span class="no">( + )</span><h2>المجموعات</h2><span class="rule"></span><span class="cnt">اختار قسم واتفرج</span></div>
+  <div class="sec-head"><span class="no">( + )</span><h2 data-i18n="sec_cats">المجموعات</h2><span class="rule"></span><span class="cnt" data-i18n="cats_hint">اختار قسم واتفرج</span></div>
   <div class="tiles" id="tiles-grid"></div>
 </div></section>
 
 <!-- ===== من شغلنا ===== -->
 <section class="dark" id="own"><div class="wrap">
-  <div class="sec-head"><span class="no">( + )</span><h2>من شغلنا</h2><span class="rule"></span><span class="cnt">من ورشتنا لبيتك</span></div>
-  <p class="sub">قطع صممناها ونفذناها بأيدينا في الورشة — وتتفصّل لك على مقاسك بنفس الجودة والتشطيب.</p>
+  <div class="sec-head"><span class="no">( + )</span><h2 data-i18n="sec_own">من شغلنا</h2><span class="rule"></span><span class="cnt" data-i18n="own_hint">من ورشتنا لبيتك</span></div>
+  <p class="sub" data-i18n="own_sub">قطع صممناها ونفذناها بأيدينا في الورشة — وتتفصّل لك على مقاسك بنفس الجودة والتشطيب.</p>
   <div class="feat-grid" id="feat-grid"></div>
 </div></section>
 
 <!-- ===== شريط القسم + الفلاتر (يظهر داخل صفحات الأقسام) ===== -->
-<div id="catbar"><div class="cb-row"><button id="cat-back" type="button">→ العودة للأقسام</button><div class="cb-t"><b id="catbar-name"></b></div></div><div id="catchips" aria-label="تنقل بين الأقسام"></div>
+<div id="catbar"><div class="cb-row"><button id="cat-back" type="button" data-i18n="back_cats">→ العودة للأقسام</button><div class="cb-t"><b id="catbar-name"></b></div></div><div id="catchips" aria-label="تنقل بين الأقسام"></div>
 <div id="filterbar">
-  <div class="frow" id="style-row"><span class="flab"><svg class="ic"><use href="#i-filter"/></svg>النمط</span><span id="stylechips"></span></div>
-  <div class="frow" id="mat-row"><span class="flab"><svg class="ic"><use href="#i-wood"/></svg>الخامة</span><select id="matfilter" aria-label="تصفية حسب الخامة"></select></div>
+  <div class="frow" id="style-row"><span class="flab"><svg class="ic"><use href="#i-filter"/></svg><span data-i18n="f_style">النمط</span></span><span id="stylechips"></span></div>
+  <div class="frow" id="mat-row"><span class="flab"><svg class="ic"><use href="#i-wood"/></svg><span data-i18n="f_mat">الخامة</span></span><select id="matfilter" aria-label="تصفية حسب الخامة"></select></div>
 </div></div>
-<p class="empty-note wrap" id="empty-note" style="display:none">لا توجد قطع مطابقة لاختيارك في هذا القسم — جرّب اختيارًا آخر، أو اطلب تفصيلها على مقاسك من زرار الواتساب.</p>
+<p class="empty-note wrap" id="empty-note" style="display:none" data-i18n="empty_note">لا توجد قطع مطابقة لاختيارك في هذا القسم — جرّب اختيارًا آخر، أو اطلب تفصيلها على مقاسك من زرار الواتساب.</p>
 
 <main id="catalog"></main>
 
 <!-- ===== الخامات والتشطيبات ===== -->
 <section class="block" id="materials"><div class="wrap">
-  <div class="sec-head"><span class="no">( + )</span><h2>الخامات والتشطيبات</h2><span class="rule"></span><span class="cnt">قلب شغلنا</span></div>
-  <p class="mat-sub">كل قطعة عندنا بتبدأ من اختيار الخامة الصح. شغلنا بيمزج بين المودرن والنيوكلاسيك بخامات طبيعية وتشطيبات مدروسة — اتعرف عليها، وقارن بينها، واختار اللي يناسب ذوقك واستخدامك. دوس على أي بطاقة عشان تشوف تفاصيلها كاملة.</p>
+  <div class="sec-head"><span class="no">( + )</span><h2 data-i18n="sec_mats">الخامات والتشطيبات</h2><span class="rule"></span><span class="cnt" data-i18n="mats_hint">قلب شغلنا</span></div>
+  <p class="mat-sub" data-i18n="mats_sub">كل قطعة عندنا بتبدأ من اختيار الخامة الصح. شغلنا بيمزج بين المودرن والنيوكلاسيك بخامات طبيعية وتشطيبات مدروسة — اتعرف عليها، وقارن بينها، واختار اللي يناسب ذوقك واستخدامك. دوس على أي بطاقة عشان تشوف تفاصيلها كاملة.</p>
 
-  <h3 class="mat-h3"><svg class="ic"><use href="#i-wood"/></svg>الأخشاب والخامات</h3>
+  <h3 class="mat-h3"><svg class="ic"><use href="#i-wood"/></svg><span data-i18n="woods_h">الأخشاب والخامات</span></h3>
   <div class="mat-grid" id="woods-grid"></div>
 
-  <h3 class="mat-h3"><svg class="ic"><use href="#i-layers"/></svg>التشطيبات النهائية</h3>
+  <h3 class="mat-h3"><svg class="ic"><use href="#i-layers"/></svg><span data-i18n="finishes_h">التشطيبات النهائية</span></h3>
   <div class="mat-grid" id="finishes-grid"></div>
 
-  <h3 class="mat-h3"><svg class="ic"><use href="#i-filter"/></svg>مقارنة سريعة بين التشطيبات</h3>
+  <h3 class="mat-h3"><svg class="ic"><use href="#i-filter"/></svg><span data-i18n="compare_h">مقارنة سريعة بين التشطيبات</span></h3>
   <div class="cmp-wrap"><table class="cmp">
-    <tr><th>التشطيب</th><th>اللمعة</th><th>الملمس</th><th>مقاومة الخدش والمية</th><th>أنسب استخدام</th></tr>
-    <tr><td><b>دوكو</b></td><td>حسب اختيارك — مطفي أو لامع</td><td>أملس وموحد</td><td>عالية مع طبقة الحماية</td><td>غرف النوم والأطفال والألوان الموحدة</td></tr>
-    <tr><td><b>قشرة طبيعية</b></td><td>هادية وطبيعية</td><td>دافئ بعروق باينة</td><td>متوسطة — تتجنب المية المباشرة</td><td>الصالونات والدريسنج والقطع المميزة</td></tr>
-    <tr><td><b>مطفي</b></td><td>بلا لمعة</td><td>مخملي ناعم</td><td>عالية وبيخفي البصمات</td><td>الاستخدام اليومي وغرف المعيشة</td></tr>
-    <tr><td><b>لامع</b></td><td>لمعة عالية</td><td>زجاجي أملس</td><td>متوسطة وبيبان عليه الغبار</td><td>المداخل والبوفيهات وقطع العرض</td></tr>
-    <tr><td><b>معالجة واقية</b></td><td>حسب التشطيب الأصلي</td><td>حسب التشطيب الأصلي</td><td>الأعلى</td><td>السفرة والمداخل والقطع القريبة من المية</td></tr>
+    <tr><th data-i18n="cmp_h1">التشطيب</th><th data-i18n="cmp_h2">اللمعة</th><th data-i18n="cmp_h3">الملمس</th><th data-i18n="cmp_h4">مقاومة المية والرطوبة</th><th data-i18n="cmp_h5">أنسب استخدام</th></tr>
+    <tr><td><b data-i18n="cmp_duco">دوكو</b></td><td data-i18n="cmp_duco_1">حسب اختيارك — مطفي أو لامع</td><td data-i18n="cmp_duco_2">أملس وموحد</td><td data-i18n="cmp_duco_3">عالية مع طبقة الحماية</td><td data-i18n="cmp_duco_4">غرف النوم والأطفال والألوان الموحدة</td></tr>
+    <tr><td><b data-i18n="cmp_ven">قشرة طبيعية</b></td><td data-i18n="cmp_ven_1">هادية وطبيعية</td><td data-i18n="cmp_ven_2">دافئ بعروق باينة</td><td data-i18n="cmp_ven_3">متوسطة — تتجنب المية المباشرة</td><td data-i18n="cmp_ven_4">الصالونات والدريسنج والقطع المميزة</td></tr>
+    <tr><td><b data-i18n="cmp_mat">مطفي</b></td><td data-i18n="cmp_mat_1">بلا لمعة</td><td data-i18n="cmp_mat_2">مخملي ناعم</td><td data-i18n="cmp_mat_3">عالية وبيخفي البصمات</td><td data-i18n="cmp_mat_4">الاستخدام اليومي وغرف المعيشة</td></tr>
+    <tr><td><b data-i18n="cmp_glo">دوكو فرن لامع</b></td><td data-i18n="cmp_glo_1">لمعة مراية عالية</td><td data-i18n="cmp_glo_2">زجاجي أملس</td><td data-i18n="cmp_glo_3">عالية — طبقة فرن صلبة</td><td data-i18n="cmp_glo_4">المداخل والبوفيهات وقطع العرض</td></tr>
+    <tr><td><b data-i18n="cmp_pro">حماية ضد الرطوبة</b></td><td data-i18n="cmp_pro_1">حسب التشطيب الأصلي</td><td data-i18n="cmp_pro_2">حسب التشطيب الأصلي</td><td data-i18n="cmp_pro_3">الأعلى — عزل كامل</td><td data-i18n="cmp_pro_4">القطع القريبة من المية والرطوبة</td></tr>
   </table></div>
 
   <div class="info-grid" style="margin-top:26px">
-    <div class="info-card"><span class="n"><svg class="ic"><use href="#i-shield"/></svg></span><h3>جودة تتطمن لها</h3><p>خامات أصلية وتقفيل مميز، وبنراجع كل قطعة قبل ما تطلع من الورشة.</p></div>
-    <div class="info-card"><span class="n"><svg class="ic"><use href="#i-ruler"/></svg></span><h3>تفصيل حسب الطلب</h3><p>أي تصميم عندنا أو من عندك، بيتفصل على مقاس مساحتك بالخامة واللون اللي تختاره.</p></div>
-    <div class="info-card"><span class="n"><svg class="ic"><use href="#i-award"/></svg></span><h3>صناعة من ورشتنا</h3><p>شغل مصري بأيدي نجارين متخصصين، وبنبعتلك صور أثناء التنفيذ.</p></div>
+    <div class="info-card"><span class="n"><svg class="ic"><use href="#i-shield"/></svg></span><h3 data-i18n="info1_h">جودة تتطمن لها</h3><p data-i18n="info1_p">خامات أصلية وتقفيل مميز، وبنراجع كل قطعة قبل ما تطلع من الورشة.</p></div>
+    <div class="info-card"><span class="n"><svg class="ic"><use href="#i-ruler"/></svg></span><h3 data-i18n="info2_h">تفصيل حسب الطلب</h3><p data-i18n="info2_p">أي تصميم عندنا أو من عندك، بيتفصل على مقاس مساحتك بالخامة واللون اللي تختاره.</p></div>
+    <div class="info-card"><span class="n"><svg class="ic"><use href="#i-award"/></svg></span><h3 data-i18n="info3_h">صناعة من ورشتنا</h3><p data-i18n="info3_p">شغل مصري بأيدي نجارين متخصصين، وبنبعتلك صور أثناء التنفيذ.</p></div>
   </div>
 
-  <h3 class="mat-h3"><svg class="ic"><use href="#i-ruler"/></svg>اختر خاماتك واطلب تفصيلك</h3>
+  <h3 class="mat-h3"><svg class="ic"><use href="#i-award"/></svg><span data-i18n="craft_h">حرفية التنفيذ</span></h3>
+  <div class="craft-grid" data-i18n-html="craft_items"></div>
+
+  <h3 class="mat-h3"><svg class="ic"><use href="#i-ruler"/></svg><span data-i18n="pick_h">اختر خاماتك واطلب تفصيلك</span></h3>
   <div class="pick-wrap">
     <div class="pick-group">
-      <p class="plab"><svg class="ic"><use href="#i-wood"/></svg>الخامة الأساسية</p>
+      <p class="plab"><svg class="ic"><use href="#i-wood"/></svg><span data-i18n="pick_wood">الخامة الأساسية</span></p>
       <div class="pick-chips" id="pick-woods"></div>
     </div>
     <div class="pick-group">
-      <p class="plab"><svg class="ic"><use href="#i-layers"/></svg>التشطيب</p>
+      <p class="plab"><svg class="ic"><use href="#i-layers"/></svg><span data-i18n="pick_fin">التشطيب</span></p>
       <div class="pick-chips" id="pick-finishes"></div>
     </div>
     <div class="pick-out">
       <p id="pick-summary">اختار الخامة والتشطيب اللي يعجبوك، وهنظبط طلبك على واتساب.</p>
-      <a class="btn brass" id="pick-wa" target="_blank" rel="noopener">اطلب بخاماتك على واتساب</a>
+      <a class="btn brass" id="pick-wa" target="_blank" rel="noopener" data-i18n="pick_wa">اطلب بخاماتك على واتساب</a>
     </div>
   </div>
 </div></section>
 
 <!-- ===== نموذج طلب تفصيل ===== -->
 <section class="block" id="order"><div class="wrap">
-  <div class="sec-head"><span class="no">( + )</span><h2>اطلب تفصيل</h2><span class="rule"></span><span class="cnt">طلبك بيتبعت واتساب جاهز</span></div>
-  <p class="mat-sub">عبّي اللي يعجبك من الخانات — الملخص بيتركب تحت وانت بتكتب، ولما تدوس إرسال هيوصلنا طلبك كامل على واتساب. المقاس واللون النهائي بنظبطهم معاك في المحادثة.</p>
+  <div class="sec-head"><span class="no">( + )</span><h2 data-i18n="sec_order">اطلب تفصيل</h2><span class="rule"></span><span class="cnt" data-i18n="order_hint">طلبك بيتبعت واتساب جاهز</span></div>
+  <p class="mat-sub" data-i18n="order_sub">عبّي اللي يعجبك من الخانات — الملخص بيتركب تحت وانت بتكتب، ولما تدوس إرسال هيوصلنا طلبك كامل على واتساب. المقاس واللون النهائي بنظبطهم معاك في المحادثة.</p>
   <div class="order-wrap">
     <form class="order-form" id="order-form" novalidate>
       <div class="fld">
-        <label for="of-room">نوع الغرفة / القطعة</label>
+        <label for="of-room" data-i18n="of_room">نوع الغرفة / القطعة</label>
         <select id="of-room"></select>
       </div>
       <div class="fld">
-        <label for="of-style">النمط</label>
+        <label for="of-style" data-i18n="of_style">النمط</label>
         <select id="of-style">
-          <option value="">لسه هختار معاكم</option>
-          <option value="مودرن">مودرن</option>
-          <option value="نيوكلاسيك">نيوكلاسيك</option>
-          <option value="مزيج مودرن ونيوكلاسيك">مزيج مودرن ونيوكلاسيك</option>
+          <option value="" data-i18n="opt_later">لسه هختار معاكم</option>
+          <option value="مودرن" data-i18n="opt_modern">مودرن</option>
+          <option value="نيوكلاسيك" data-i18n="opt_neo">نيوكلاسيك</option>
+          <option value="مزيج مودرن ونيوكلاسيك" data-i18n="opt_mix">مزيج مودرن ونيوكلاسيك</option>
         </select>
       </div>
       <div class="fld">
-        <label for="of-wood">الخامة المفضلة</label>
+        <label for="of-wood" data-i18n="of_wood">الخامة المفضلة</label>
         <select id="of-wood"></select>
       </div>
       <div class="fld">
-        <label for="of-finish">التشطيب المفضل</label>
+        <label for="of-finish" data-i18n="of_finish">التشطيب المفضل</label>
         <select id="of-finish"></select>
       </div>
-      <div class="fld full">
-        <label for="of-size">المقاسات (لو معروفة)</label>
-        <input type="text" id="of-size" placeholder="مثال: دولاب 240 سم عرض في 260 سم ارتفاع" autocomplete="off">
+      <div class="fld">
+        <label for="of-fabric" data-i18n="of_fabric">التنجيد (للركنات والأنتريهات)</label>
+        <select id="of-fabric"></select>
       </div>
       <div class="fld full">
-        <label for="of-notes">ملاحظات</label>
-        <textarea id="of-notes" rows="3" placeholder="أي تفاصيل تانية: لون معين، صورة عندك عايز زيها، ميعاد الاستلام…"></textarea>
+        <label for="of-size" data-i18n="of_size">المقاسات (لو معروفة)</label>
+        <input type="text" id="of-size" data-i18n-ph="of_size_ph" placeholder="مثال: دولاب 240 سم عرض في 260 سم ارتفاع" autocomplete="off">
+      </div>
+      <div class="fld full">
+        <label for="of-notes" data-i18n="of_notes">ملاحظات</label>
+        <textarea id="of-notes" rows="3" data-i18n-ph="of_notes_ph" placeholder="أي تفاصيل تانية: لون معين، صورة عندك عايز زيها، ميعاد الاستلام…"></textarea>
       </div>
     </form>
     <aside class="osummary" aria-live="polite">
-      <h3><svg class="ic"><use href="#i-ruler"/></svg>ملخص طلبك</h3>
+      <h3><svg class="ic"><use href="#i-ruler"/></svg><span data-i18n="sum_title">ملخص طلبك</span></h3>
       <div class="osum-body" id="of-summary"></div>
       <div class="osum-actions">
-        <a class="btn brass" id="of-wa" target="_blank" rel="noopener"><svg class="ic fill"><use href="#i-wa"/></svg>إرسال الطلب واتساب</a>
-        <button class="btn ink" id="of-copy" type="button"><svg class="ic"><use href="#i-copy"/></svg>نسخ ملخص الطلب</button>
+        <a class="btn brass" id="of-wa" target="_blank" rel="noopener"><svg class="ic fill"><use href="#i-wa"/></svg><span data-i18n="sum_send">إرسال الطلب واتساب</span></a>
+        <button class="btn ink" id="of-copy" type="button"><svg class="ic"><use href="#i-copy"/></svg><span data-i18n="sum_copy">نسخ ملخص الطلب</span></button>
       </div>
-      <p class="osum-note">من غير أي التزام — دي بداية كلام، وهنرد عليك بالتفاصيل والمقاس المناسب.</p>
+      <p class="osum-note" data-i18n="sum_note">من غير أي التزام — دي بداية كلام، وهنرد عليك بالتفاصيل والمقاس المناسب.</p>
     </aside>
   </div>
 </div></section>
 
 <!-- ===== إزاي تطلب ===== -->
 <section class="block" id="how"><div class="wrap">
-  <div class="sec-head"><span class="no">( + )</span><h2>إزاي تطلب؟</h2><span class="rule"></span></div>
+  <div class="sec-head"><span class="no">( + )</span><h2 data-i18n="sec_how">إزاي تطلب؟</h2><span class="rule"></span></div>
   <div class="steps">
-    <div class="step"><span class="n">+</span><h3>اختار التصميم</h3><p>اتفرج على المجموعات، ولو عندك صورة أو فكرة خاصة ابعتهالنا.</p></div>
-    <div class="step"><span class="n">+</span><h3>كلمنا واتساب</h3><p>هنظبط معاك المقاسات والخامة واللون، ونحدد معاك مدة التنفيذ بصراحة.</p></div>
-    <div class="step"><span class="n">+</span><h3>التنفيذ في الورشة</h3><p>بنفذ قطعتك بخشب زان طبيعي وتشطيب نضيف، وبنبعتلك صور أثناء الشغل.</p></div>
-    <div class="step"><span class="n">+</span><h3>التوصيل والتركيب</h3><p>توصلك لحد البيت وتستلمها جاهزة على الاستخدام.</p></div>
+    <div class="step"><span class="n">+</span><h3 data-i18n="step1_h">اختار التصميم</h3><p data-i18n="step1_p">اتفرج على المجموعات، ولو عندك صورة أو فكرة خاصة ابعتهالنا.</p></div>
+    <div class="step"><span class="n">+</span><h3 data-i18n="step2_h">كلمنا واتساب</h3><p data-i18n="step2_p">هنظبط معاك المقاسات والخامة واللون، ونحدد معاك مدة التنفيذ بصراحة.</p></div>
+    <div class="step"><span class="n">+</span><h3 data-i18n="step3_h">التنفيذ في الورشة</h3><p data-i18n="step3_p">بنفذ قطعتك بخشب زان طبيعي وتشطيب نضيف، وبنبعتلك صور أثناء الشغل.</p></div>
+    <div class="step"><span class="n">+</span><h3 data-i18n="step4_h">التوصيل والتركيب</h3><p data-i18n="step4_p">توصلك لحد البيت وتستلمها جاهزة على الاستخدام.</p></div>
   </div>
 </div></section>
 
 <!-- ===== الأسئلة الشائعة ===== -->
 <section class="block" id="faq"><div class="wrap">
-  <div class="sec-head"><span class="no">( + )</span><h2>أسئلة بتتكرر</h2><span class="rule"></span></div>
-  <details><summary>التصميمات دي جاهزة ولا تفصيل؟<span class="pl">+</span></summary><p class="ans">أي تصميم يعجبك بنفذه لك تفصيل على مقاسك، وتقدر تعدّل اللون والخامة والمقاسات. وفيه قطع من شغلنا جاهزة للعرض في قسم «من شغلنا».</p></details>
-  <details><summary>بتستخدموا خشب إيه؟<span class="pl">+</span></summary><p class="ans">الأساس عندنا خشب زان طبيعي في الهياكل، وقشرة طبيعية في التشطيبات — خامات تعيش وتستحمل.</p></details>
-  <details><summary>فيه توصيل لمحافظتي؟<span class="pl">+</span></summary><p class="ans">أيوه، بنشحن لجميع المحافظات لحد باب البيت.</p></details>
-  <details><summary>مدة التنفيذ قد إيه؟<span class="pl">+</span></summary><p class="ans">بتتحدد حسب القطعة وحجم الشغل، وهنقولك المدة بالظبط قبل ما نبدأ — وبنبعت صور أثناء التنفيذ.</p></details>
-  <details><summary>ينفع أبعت صورة من عندي تنفذوها؟<span class="pl">+</span></summary><p class="ans">أكيد — ابعت الصورة على واتساب وهنفذها لك بالمقاسات والخامة اللي تناسبك.</p></details>
+  <div class="sec-head"><span class="no">( + )</span><h2 data-i18n="sec_faq">أسئلة بتتكرر</h2><span class="rule"></span></div>
+  <details><summary><span data-i18n="faq1_q">التصميمات دي جاهزة ولا تفصيل؟</span><span class="pl">+</span></summary><p class="ans" data-i18n="faq1_a">أي تصميم يعجبك بنفذه لك تفصيل على مقاسك، وتقدر تعدّل اللون والخامة والمقاسات. وفيه قطع من شغلنا جاهزة للعرض في قسم «من شغلنا».</p></details>
+  <details><summary><span data-i18n="faq2_q">بتستخدموا خشب إيه؟</span><span class="pl">+</span></summary><p class="ans" data-i18n="faq2_a">الأساس عندنا خشب زان طبيعي في الهياكل، وقشرة طبيعية في التشطيبات — خامات تعيش وتستحمل.</p></details>
+  <details><summary><span data-i18n="faq3_q">فيه توصيل لمحافظتي؟</span><span class="pl">+</span></summary><p class="ans" data-i18n="faq3_a">أيوه، بنشحن لجميع المحافظات لحد باب البيت.</p></details>
+  <details><summary><span data-i18n="faq4_q">مدة التنفيذ قد إيه؟</span><span class="pl">+</span></summary><p class="ans" data-i18n="faq4_a">بتتحدد حسب القطعة وحجم الشغل، وهنقولك المدة بالظبط قبل ما نبدأ — وبنبعت صور أثناء التنفيذ.</p></details>
+  <details><summary><span data-i18n="faq5_q">ينفع أبعت صورة من عندي تنفذوها؟</span><span class="pl">+</span></summary><p class="ans" data-i18n="faq5_a">أكيد — ابعت الصورة على واتساب وهنفذها لك بالمقاسات والخامة اللي تناسبك.</p></details>
 </div></section>
 
 <footer><div class="wrap">
-  <p class="big">الحمد <span class="b">للموبيليا</span></p>
+  <p class="big" data-i18n-html="brand_split">الحمد <span class="b">للموبيليا</span></p>
   <div class="fl">
-    <span>أثاث فاخر وتفصيل على المقاس</span>
-    <a href="#materials">الخامات والتشطيبات</a>
-    <a href="#order">اطلب تفصيل</a>
+    <span data-i18n="foot_tag">أثاث فاخر وتفصيل على المقاس</span>
+    <a href="#materials" data-i18n="nav_mats">الخامات والتشطيبات</a>
+    <a href="#order" data-i18n="nav_order">اطلب تفصيل</a>
     <a class="mono" href="tel:+201029660311" dir="ltr">+20 102 966 0311</a>
-    <span>شحن لجميع المحافظات — صناعة مصرية بخامات طبيعية</span>
+    <span data-i18n="foot_ship">شحن لجميع المحافظات — صناعة مصرية بخامات طبيعية</span>
+  </div>
+</div>
+  <div class="stamp-row">
+    <div class="stamp" aria-hidden="true"><span data-i18n="stamp_top">حرفة</span><b data-i18n="stamp_brand">الحمد</b></div>
+    <p class="stamp-line" data-i18n="stamp_line">كل قطعة تطلع من ورشتنا شايلة بصمتنا</p>
+    <button class="motion-btn" id="motion-toggle" type="button" aria-pressed="true"></button>
   </div>
 </div></footer>
 
@@ -271,26 +285,26 @@
     <div class="dots" id="dots"></div>
   </div>
   <div class="wrap body">
-    <span class="badge" id="sheet-badge" style="display:none">من شغلنا</span>
+    <span class="badge" id="sheet-badge" style="display:none" data-i18n="badge_own">من شغلنا</span>
     <h2 id="sheet-title"></h2>
-    <p class="desc" id="sheet-desc"></p>
+    <p class="desc" id="sheet-desc" dir="auto"></p>
     <dl class="meta">
-      <div><dt>القسم</dt><dd id="sheet-catname"></dd></div>
-      <div id="row-style" style="display:none"><dt>النمط</dt><dd id="sheet-style"></dd></div>
-      <div id="row-mats" style="display:none"><dt>الخامة</dt><dd id="sheet-mats"></dd></div>
-      <div><dt>التعديل</dt><dd>قابل للتعديل والتفصيل حسب المقاس والطلب — اللون والخامة حسب اختيارك</dd></div>
+      <div><dt data-i18n="sh_cat">القسم</dt><dd id="sheet-catname"></dd></div>
+      <div id="row-style" style="display:none"><dt data-i18n="sh_style">النمط</dt><dd id="sheet-style"></dd></div>
+      <div id="row-mats" style="display:none"><dt data-i18n="sh_mat">الخامة</dt><dd id="sheet-mats"></dd></div>
+      <div><dt data-i18n="sh_custom">التعديل</dt><dd data-i18n="sh_custom_v">قابل للتعديل والتفصيل حسب المقاس والطلب — اللون والخامة حسب اختيارك</dd></div>
     </dl>
     <div class="matbox" id="matbox">
-      <h3><svg class="ic"><use href="#i-layers"/></svg>الخامات والتشطيبات</h3>
+      <h3><svg class="ic"><use href="#i-layers"/></svg><span data-i18n="sec_mats">الخامات والتشطيبات</span></h3>
       <p id="matbox-own" style="display:none"></p>
-      <p id="matbox-gen">خامات متاحة لتفصيل هذه القطعة عندنا: خشب زان طبيعي للهياكل، وقشرة طبيعية أو ألواح MDF وكونتر للواجهات، وتشطيب دوكو مطفي أو لامع أو قشرة طبيعية — وهنساعدك تختار الأنسب لذوقك واستخدامك.</p>
-      <button class="btn sm ink" id="matbox-go" type="button">اتعرف على الخامات والتشطيبات</button>
+      <p id="matbox-gen" data-i18n="sh_mats_gen">خامات متاحة لتفصيل هذه القطعة عندنا: خشب زان طبيعي للهياكل، وقشرة طبيعية أو ألواح MDF وكونتر للواجهات، وتشطيب دوكو مطفي أو دوكو فرن لامع أو قشرة طبيعية — وهنساعدك تختار الأنسب لذوقك واستخدامك.</p>
+      <button class="btn sm ink" id="matbox-go" type="button" data-i18n="sh_mats_go">اتعرف على الخامات والتشطيبات</button>
     </div>
     <div class="cta">
-      <a class="btn brass" id="sheet-wa" target="_blank" rel="noopener">اطلبها على واتساب</a>
-      <button class="btn ink" id="sheet-zoom">شوف الصورة مكبرة</button>
+      <a class="btn brass" id="sheet-wa" target="_blank" rel="noopener" data-i18n="sh_wa">اطلبها على واتساب</a>
+      <button class="btn ink" id="sheet-zoom" data-i18n="sh_zoom">شوف الصورة مكبرة</button>
     </div>
-    <p class="hint">اسحب يمين وشمال للتنقل بين صور القطعة — ودوس على الصورة للتكبير.</p>
+    <p class="hint" data-i18n="sh_hint">اسحب يمين وشمال للتنقل بين صور القطعة — ودوس على الصورة للتكبير.</p>
   </div>
 </div>
 
@@ -302,14 +316,14 @@
       <span class="mm-kind" id="mm-kind"></span>
       <button class="xbtn" id="mm-close" aria-label="إغلاق">×</button>
     </div>
-    <div class="mm-ic"><span class="mm-medal"><svg class="ic"><use id="mm-use" href="#i-wood"/></svg></span></div>
+    <div class="mm-photo"><img id="mm-img" alt=""><span class="mm-medal"><svg class="ic"><use id="mm-use" href="#i-wood"/></svg></span></div>
     <div class="mm-body">
       <h3 id="mm-name"></h3>
       <p class="mm-intro" id="mm-intro"></p>
       <dl class="meta" id="mm-rows"></dl>
-      <h4 class="mm-fh">أهم المميزات</h4>
+      <h4 class="mm-fh" data-i18n="mm_feats">أهم المميزات</h4>
       <ul class="mm-feats" id="mm-feats"></ul>
-      <a class="btn brass" id="mm-wa" target="_blank" rel="noopener">اطلب تفصيل بالخامة دي واتساب</a>
+      <a class="btn brass" id="mm-wa" target="_blank" rel="noopener" data-i18n="mm_wa">اطلب تفصيل بالخامة دي واتساب</a>
     </div>
   </div>
 </div>
