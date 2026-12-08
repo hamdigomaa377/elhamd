@@ -137,11 +137,11 @@ function applyLangStatics() {
 
 /* ===== 2) قائمة الموبايل (Drawer) ===== */
 const drawer = $('#drawer'), ovl = $('#ovl'), sheet = $('#sheet'), menuBtn = $('#menu-open');
-function openDrawer() { drawer.classList.add('open'); ovl.classList.add('on'); menuBtn.setAttribute('aria-expanded', 'true'); document.body.style.overflow = 'hidden'; }
+function openDrawer() { if (!drawer.classList.contains('open')) navPush('drawer'); drawer.classList.add('open'); ovl.classList.add('on'); menuBtn.setAttribute('aria-expanded', 'true'); document.body.style.overflow = 'hidden'; }
 function closeDrawer() { drawer.classList.remove('open'); ovl.classList.remove('on'); menuBtn.setAttribute('aria-expanded', 'false'); if (!sheet.classList.contains('open')) document.body.style.overflow = ''; }
 menuBtn.addEventListener('click', openDrawer);
-$('#menu-close').addEventListener('click', closeDrawer);
-ovl.addEventListener('click', closeDrawer);
+$('#menu-close').addEventListener('click', () => navBackOr('drawer', closeDrawer));
+ovl.addEventListener('click', () => navBackOr('drawer', closeDrawer));
 $$('.dlink').forEach(a => a.addEventListener('click', closeDrawer));
 function buildDrawerCats() {
   const dc = $('#drawer-cats'); dc.innerHTML = '';
@@ -247,6 +247,7 @@ function setActiveSec() {
   if (c) $('#catbar-name').textContent = catName(c);
 }
 function openCat(id, scroll) {
+  if (document.body.dataset.view !== 'cat') navPush('cat');
   curCat = id;
   document.body.dataset.view = 'cat';
   setActiveSec();
@@ -260,7 +261,7 @@ function closeCat() {
   const t = $('#tiles');
   if (t) t.scrollIntoView({ behavior: 'smooth' });
 }
-$('#cat-back').addEventListener('click', closeCat);
+$('#cat-back').addEventListener('click', () => navBackOr('cat', closeCat));
 function buildCatChips() {
   const cc = $('#catchips'); cc.innerHTML = '';
   CATS.forEach(c => {
@@ -361,12 +362,13 @@ function openSheet(p, backCat) {
   lines.push('', T('wa_piece_q'));
   $('#sheet-wa').href = waURL(lines.join('\n'));
   renderSheetView();
+  if (!sheet.classList.contains('open')) navPush('sheet');
   sheet.classList.add('open');
   sheet.scrollTop = 0;
   document.body.style.overflow = 'hidden';
 }
 function closeSheet() { sheet.classList.remove('open'); if (!drawer.classList.contains('open')) document.body.style.overflow = ''; }
-$('#sheet-close').addEventListener('click', closeSheet);
+$('#sheet-close').addEventListener('click', () => navBackOr('sheet', closeSheet));
 $('#v-prev').addEventListener('click', () => { curView = (curView - 1 + views(curPiece).length) % views(curPiece).length; renderSheetView(); });
 $('#v-next').addEventListener('click', () => { curView = (curView + 1) % views(curPiece).length; renderSheetView(); });
 $('#stage-img').addEventListener('click', () => openViewer(curView));
@@ -404,6 +406,7 @@ function openViewer(i) {
   $('#vv-next').style.display = multi ? '' : 'none';
   const dots = $('#vdots'); dots.innerHTML = '';
   if (multi) views(curPiece).forEach((v, j) => { const d = document.createElement('i'); if (j === vIdx) d.className = 'on'; dots.appendChild(d); });
+  if (!viewer.classList.contains('open')) navPush('viewer');
   viewer.classList.add('open');
 }
 function closeViewer() { viewer.classList.remove('open'); }
@@ -414,7 +417,7 @@ function vNav(d) {
   vApply();
   $$('#vdots i').forEach((el, j) => el.classList.toggle('on', j === vIdx));
 }
-$('#viewer-close').addEventListener('click', closeViewer);
+$('#viewer-close').addEventListener('click', () => navBackOr('viewer', closeViewer));
 $('#vv-prev').addEventListener('click', () => vNav(-1));
 $('#vv-next').addEventListener('click', () => vNav(1));
 (function () {
@@ -487,12 +490,13 @@ function openMatModal(it, kind) {
   const feats = (LANG === 'en' && it.features_en) ? it.features_en : it.features;
   $('#mm-feats').innerHTML = feats.map(x => '<li><svg class="ic"><use href="#i-check"/></svg><span>' + esc(x) + '</span></li>').join('');
   $('#mm-wa').href = waURL([T('wa_hello'), '', kind === 'wood' ? T('wa_mat') : T('wa_mat_fin'), '«' + itemName(it) + '»'].join('\n'));
+  if (!matModal.classList.contains('open')) navPush('mat');
   matModal.classList.add('open');
   document.body.style.overflow = 'hidden';
 }
 function closeMatModal() { matModal.classList.remove('open'); if (!sheet.classList.contains('open') && !drawer.classList.contains('open')) document.body.style.overflow = ''; }
-$('#mm-close').addEventListener('click', closeMatModal);
-$('.mm-ovl').addEventListener('click', closeMatModal);
+$('#mm-close').addEventListener('click', () => navBackOr('mat', closeMatModal));
+$('.mm-ovl').addEventListener('click', () => navBackOr('mat', closeMatModal));
 
 /* ===== 7) منتقي الخامات ===== */
 const pickState = { wood: '', finish: '' };
@@ -830,6 +834,31 @@ en: {
 window.addEventListener('pointermove', e => {
   if (e.pointerType === 'mouse') document.body.classList.add('has-mouse');
 }, { passive: true, once: true });
+
+/* ===== زر رجوع أندرويد: التنقّل داخل الموقع بدل الخروج منه ===== */
+var navCount = { cat: 0, sheet: 0, viewer: 0, mat: 0, drawer: 0 };
+function navPush(layer) { try { history.pushState({ elhamd: layer }, ''); } catch (e) {} navCount[layer]++; }
+function navBackOr(layer, fn) { if (navCount[layer] > 0) { history.back(); } else { fn(); } }
+function topLayer() {
+  if (viewer.classList.contains('open')) return 'viewer';
+  if (matModal.classList.contains('open')) return 'mat';
+  if (sheet.classList.contains('open')) return 'sheet';
+  if (drawer.classList.contains('open')) return 'drawer';
+  if (document.body.dataset.view === 'cat') return 'cat';
+  return null;
+}
+function closeLayer(l) {
+  if (l === 'viewer') closeViewer();
+  else if (l === 'mat') closeMatModal();
+  else if (l === 'sheet') closeSheet();
+  else if (l === 'drawer') closeDrawer();
+  else if (l === 'cat') closeCat();
+}
+window.addEventListener('popstate', function () {
+  var l = topLayer();
+  if (l) { closeLayer(l); if (navCount[l] > 0) navCount[l]--; }
+  else { navCount = { cat: 0, sheet: 0, viewer: 0, mat: 0, drawer: 0 }; }
+});
 
 /* ===== 12) التهيئة ===== */
 $('#of-style').onchange = renderSummary;
