@@ -38,6 +38,31 @@ var WOODS = [
   ]
  },
  {
+  "id": "mouski",
+  "name": "موسكي نضيف",
+  "name_en": "Clean Pine (Mouski)",
+  "icon": "i-wood",
+  "img": "mat-mouski.jpg",
+  "intro": "خشب صنوبر طبيعي فاتح اللون — بنشتغل بالموسكي النضيف: عروق مستقيمة هادية وعُقد قليلة جداً، خفيف وسهل التشكيل وبيقبل الدهان كويس.",
+  "intro_en": "A light natural pine — we work with clean-grade mouski: straight, calm grain with very few knots; light, easy to shape, and it takes paint well.",
+  "texture": "ملمس ناعم خفيف بعروق مستقيمة ولون كريمي فاتح مميز.",
+  "texture_en": "A soft, light feel with straight grain and a distinctive pale cream tone.",
+  "uses": "القوايم الداخلية والضلف والأجزاء اللي محتاجة خفة وسهولة تشكيل — اختيار عملي في التفصيل.",
+  "uses_en": "Inner frames, doors and parts that need lightness and easy shaping — a practical choice for custom work.",
+  "features": [
+   "موسكي نضيف — عُقد قليلة ولون موحّد",
+   "خفيف وسهل التشكيل والتفصيل",
+   "بيقبل الدهانات والتشطيبات بشكل ممتاز",
+   "اختيار عملي اقتصادي من غير ما يقلل الجودة"
+  ],
+  "features_en": [
+   "Clean grade — few knots, even colour",
+   "Light and easy to shape",
+   "Takes paints and finishes excellently",
+   "A practical, economical choice without cutting quality"
+  ]
+ },
+ {
   "id": "veneer",
   "name": "قشرة طبيعية",
   "name_en": "Natural Veneer",
@@ -302,4 +327,4 @@ var FINISHES = [
 ];
 
 /* ===== اختيارات منتقي «اختر خاماتك» ونموذج الطلب ===== */
-var PICK = {"woods": ["زان طبيعي", "قشرة أرو", "قشرة جوز تركي", "قشرة ماهوجني", "قشرة زان", "ألواح MDF", "ألواح كونتر", "كونتر طبقات أبلكاش"], "woods_en": ["Natural Beech", "Oak Veneer", "Turkish Walnut Veneer", "Mahogany Veneer", "Beech Veneer", "MDF Boards", "Blockboard", "Plywood"], "finishes": ["دوكو مطفي", "دوكو فرن لامع", "تشطيب قشرة طبيعية", "حماية ضد الرطوبة"], "finishes_en": ["Matte Duco", "High-Gloss Oven Duco", "Natural Veneer Finish", "Moisture Protection"]};
+var PICK = {"woods": ["زان طبيعي", "موسكي نضيف", "قشرة أرو", "قشرة جوز تركي", "قشرة ماهوجني", "قشرة زان", "ألواح MDF", "ألواح كونتر", "كونتر طبقات أبلكاش"], "woods_en": ["Natural Beech", "Clean Pine (Mouski)", "Oak Veneer", "Turkish Walnut Veneer", "Mahogany Veneer", "Beech Veneer", "MDF Boards", "Blockboard", "Plywood"], "finishes": ["دوكو مطفي", "دوكو فرن لامع", "تشطيب قشرة طبيعية", "حماية ضد الرطوبة"], "finishes_en": ["Matte Duco", "High-Gloss Oven Duco", "Natural Veneer Finish", "Moisture Protection"]};
