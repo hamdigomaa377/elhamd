@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hamdigomaa377.github.io/elhamd/sitemap.xml
