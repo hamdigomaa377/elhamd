@@ -26,7 +26,7 @@ try { LANG = localStorage.getItem('elhamd-lang') === 'en' ? 'en' : 'ar'; } catch
 const STR = {
 ar: {
   title: 'الحمد للموبيليا — أثاث فاخر وتفصيل على المقاس', close: 'إغلاق',
-  all: 'الكل', details: 'التفاصيل', multi: 'مناظر متعددة',
+  all: 'الكل', details: 'التفاصيل', multi: 'مناظر متعددة', flip: 'تقليب المناظر',
   go_order: 'اطلبها واتساب', go_browse: 'تصفح القسم', badge_own: 'من شغلنا',
   sub_own: 'من شغلنا الحقيقي — ويتفصّل على مقاسك', sub_friend: 'تصميم يتنفذ تفصيل على مقاسك', sub_gen: 'تفصيل على المقاس — خشب طبيعي',
   sh_mats_own: 'الخامات المذكورة في بيانات هذه القطعة: {mats} — وتقدر تطلبها بخامات تانية من قسم الخامات والتشطيبات.',
@@ -51,7 +51,7 @@ ar: {
 },
 en: {
   title: 'Elhamd Mobilia — Fine Furniture, Made to Measure', close: 'Close',
-  all: 'All', details: 'Details', multi: 'Multiple views',
+  all: 'All', details: 'Details', multi: 'Multiple views', flip: 'Flip views',
   go_order: 'Order on WhatsApp', go_browse: 'Browse category', badge_own: 'Our own work',
   sub_own: 'Our real workshop work — tailored to your size', sub_friend: 'A design built custom to your size', sub_gen: 'Made to measure — natural wood',
   sh_mats_own: 'Materials listed for this piece: {mats} — you can also order it in other materials from the Materials & Finishes section.',
@@ -193,6 +193,7 @@ function imHTML(p) {
   return '<span class="im"><img src="images/' + vs[0] + '" alt="" loading="lazy" decoding="async">' + alt +
     (st ? '<span class="style-tag">' + esc(styleLabel(st)) + '</span>' : '') +
     (vs.length > 1 ? '<span class="mv-badge">' + T('multi') + '</span>' : '') +
+    (vs.length > 1 ? '<span class="flip" role="button" aria-label="' + T('flip') + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4 3 8l4 4"/><path d="M3 8h14"/><path d="m17 20 4-4-4-4"/><path d="M21 16H7"/></svg></span>' : '') +
     (p.kind === 'own' ? stampMark() : '') + '</span>';
 }
 function cardHTML(p, feat) {
@@ -204,6 +205,18 @@ function makeCard(p, feat) {
   const b = document.createElement('button');
   b.className = feat ? 'feat-card' : 'card'; b.type = 'button';
   b.innerHTML = cardHTML(p, feat);
+  const flipEl = b.querySelector('.flip');
+  if (flipEl) {
+    let cyc = 0;
+    flipEl.addEventListener('click', e => {
+      e.stopPropagation();
+      const vs = views(p);
+      cyc = (cyc + 1) % vs.length;
+      b.querySelector('.im > img').src = 'images/' + vs[cyc];
+      const alt = b.querySelector('.im > img.alt');
+      if (alt) alt.src = 'images/' + vs[(cyc + 1) % vs.length];
+    });
+  }
   b.addEventListener('click', () => openSheet(p, curCat));
   return b;
 }
