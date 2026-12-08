@@ -109,6 +109,29 @@ var WOODS = [
   ]
  },
  {
+  "id": "ablakash",
+  "name": "كونتر طبقات أبلكاش",
+  "name_en": "Plywood (Ablakash)",
+  "icon": "i-layers",
+  "img": "mat-ablakash.jpg",
+  "intro": "أبلكاش عالي الجودة: طبقات رقيقة من قشرة الخشب ملزوقة بالتبادل — طبقة بالطول وطبقة بالعرض — فبيدي اللوح قوة وثبات عالي ضد الشد والالتواء.",
+  "intro_en": "High-quality plywood: thin wood veneer plies glued in alternating directions — one lengthwise, one crosswise — giving the board real strength and stability against pulling and warping.",
+  "texture": "حرف اللوح باين عليه الطبقات المتراكبة، وسطحه مستوٍ جاهز للدهان أو التلبيس بالقشرة.",
+  "texture_en": "The edge shows the stacked plies; the surface is flat and ready for paint or veneer facing.",
+  "uses": "أرضيات الدواليب والأدراج والأسطح اللي محتاجة قوة تحمّل وثبات.",
+  "uses_en": "Wardrobe bases, drawers and surfaces that need load strength and stability.",
+  "features": [
+   "طبقات أبلكاش متراكبة بالتبادل لثبات أعلى",
+   "قوة تحمّل عالية ضد الشد والكسر",
+   "سطح مستوٍ بيقبل الدهان والقشرة"
+  ],
+  "features_en": [
+   "Cross-laminated plies for greater stability",
+   "High strength against pulling and breaking",
+   "Flat surface that takes paint and veneer"
+  ]
+ },
+ {
   "id": "hardware",
   "name": "إكسسوارات ومفصلات ومجاري",
   "name_en": "Accessories, Hinges & Slides",
@@ -279,4 +302,4 @@ var FINISHES = [
 ];
 
 /* ===== اختيارات منتقي «اختر خاماتك» ونموذج الطلب ===== */
-var PICK = {"woods": ["زان طبيعي", "قشرة أرو", "قشرة جوز تركي", "قشرة ماهوجني", "قشرة زان", "ألواح MDF", "ألواح كونتر"], "woods_en": ["Natural Beech", "Oak Veneer", "Turkish Walnut Veneer", "Mahogany Veneer", "Beech Veneer", "MDF Boards", "Blockboard"], "finishes": ["دوكو مطفي", "دوكو فرن لامع", "تشطيب قشرة طبيعية", "حماية ضد الرطوبة"], "finishes_en": ["Matte Duco", "High-Gloss Oven Duco", "Natural Veneer Finish", "Moisture Protection"]};
+var PICK = {"woods": ["زان طبيعي", "قشرة أرو", "قشرة جوز تركي", "قشرة ماهوجني", "قشرة زان", "ألواح MDF", "ألواح كونتر", "كونتر طبقات أبلكاش"], "woods_en": ["Natural Beech", "Oak Veneer", "Turkish Walnut Veneer", "Mahogany Veneer", "Beech Veneer", "MDF Boards", "Blockboard", "Plywood"], "finishes": ["دوكو مطفي", "دوكو فرن لامع", "تشطيب قشرة طبيعية", "حماية ضد الرطوبة"], "finishes_en": ["Matte Duco", "High-Gloss Oven Duco", "Natural Veneer Finish", "Moisture Protection"]};
